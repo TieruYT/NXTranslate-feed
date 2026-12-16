@@ -1,33 +1,68 @@
 # NX Translate — Katalog Spolszczeń PL (Feed)
 
-Oficjalny katalog podpisanych paczek spolszczeń na Nintendo Switch dla aplikacji **NX Translate** (od wersji `0.8.1`).
+🇵🇱 **Polski (domyślny)** · 🇬🇧 [English](./README.en.md)
 
-- 📋 **[Pełna lista opublikowanych paczek wg autorów (KATALOG.md)](./KATALOG.md)** — gry, `Title ID`, wersje wydań, wymagane wersje gier i linki źródłowe.
-- 📦 **[Release `feed` (pliki `catalog.nxt` + `.nxt`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** — opis wydania zawsze zawiera aktualną tabelę wszystkich wgranych paczek.
-- 📝 **[Zgłoś nowe spolszczenie lub aktualizację (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — formularz dla autorów.
+Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla aplikacji **[NX Translate](https://github.com/TieruYT/NXTranslate)** (od wersji `0.8.1`). Dzięki niemu konsola pobiera, weryfikuje i aktualizuje spolszczenia bezpośrednio przez Wi-Fi — bez komputera i bez ręcznego kopiowania plików.
 
-## Dla autorów spolszczeń — jak zgłosić aktualizację?
-1. Sprawdź w **[KATALOG.md](./KATALOG.md)** lub w opisie **[Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)**, jaka wersja Twojej paczki jest obecnie wgrana (oraz czy ma oznaczenie `⚠️ brak wersji`).
-2. Przejdź do zakładki **Issues** → **New issue** → **Zgłoszenie / aktualizacja spolszczenia PL**.
-3. Podaj nową wersję spolszczenia, potwierdzoną wersję gry i link do paczki. Po weryfikacji podpisujemy `catalog.nxt` i wrzucamy tylko zaktualizowany plik — gracze w **NX Translate 0.8+** od razu zobaczą ją w sekcji **Aktualizuj wszystkie**.
+- 📋 **[Pełna lista opublikowanych spolszczeń wg autorów (KATALOG.md)](./KATALOG.md)**
+- 📦 **[Pliki katalogu — Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog.nxt` + zweryfikowane paczki `.nxt`)
+- 📝 **[Formularz zgłoszeń i aktualizacji dla autorów (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)**
+- 🎮 **[Aplikacja NX Translate (kod i wydania `.nro`)](https://github.com/TieruYT/NXTranslate)**
 
-## Paczki oczekujące (nieobecne jeszcze w feedzie `romfs`-only)
+---
+
+## Jak używać na Nintendo Switch (dla graczy)
+
+1. Pobierz najnowszą wersję **NX Translate (`0.8.2+`)** z [TieruYT/NXTranslate/releases](https://github.com/TieruYT/NXTranslate/releases).
+2. Umieść na karcie SD w katalogu `sdmc:/switch/NXTranslate/`:
+   - `NXTranslate.nro`
+   - `cacert.pem` (certyfikaty CA do połączeń HTTPS)
+   - `online.txt` o treści:
+     ```text
+     https://github.com/TieruYT/NXTranslate-feed/releases/download/feed
+     75e0c3b232e95b03f33368155068d615f171bfb32ef2bb5ec1734ef743efc742
+     ```
+3. Zamknij gry, uruchom **dowolną grę z przytrzymanym `R`**, otwórz **NX Translate** w hbmenu i naciśnij **`R`**.
+4. Na ekranie **Dashboardu**:
+   - **`A` (`Spolszcz wszystkie`)** — pobiera i instaluje wszystkie zgodne spolszczenia dla Twoich gier.
+   - **`X` (`Aktualizuj wszystkie`)** — aktualizuje już wgrane spolszczenia NX, gdy autor wypuści nowszą wersję.
+   - **`Y` (`Przeglądaj katalog`)** — podgląd Twoich gier oraz pełnego katalogu.
+   - **`ZR` (`Zarządzaj spolszczeniami`)** — cofanie spolszczenia do `Inbox`, ponowna instalacja lub usuwanie z `Inbox`.
+
+---
+
+## Jak zgłosić nowe spolszczenie lub aktualizację (dla autorów)
+
+Chcemy, aby każdy autor miał pełną widoczność swojej pracy (autorstwo + bezpośredni link źródłowy) oraz najprostszy możliwy sposób na dostarczanie poprawek graczom.
+
+### Krok po kroku:
+1. **Sprawdź swoją grę w [KATALOG.md](./KATALOG.md)** (lub w opisie [Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)):
+   - Zobaczysz tam dokładny numer wydania, `Title ID` oraz status wersji gry.
+   - Gry oznaczone **`⚠️ brak wersji`** są widoczne w katalogu, ale pomijane przy zbiorczej instalacji dopóki nie potwierdzimy dokładnej wersji gry (np. `1.0.1`).
+2. **Otwórz [Formularz zgłoszeń (New Issue)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** i wybierz **Zgłoszenie / aktualizacja spolszczenia PL**.
+3. **Wypełnij pola formularza:**
+   - **Rodzaj zgłoszenia:** nowe spolszczenie / aktualizacja / potwierdzenie wersji gry,
+   - **Tytuł gry** i **`Title ID`** (16 znaków hex, np. `0100FD8022DAA000`),
+   - **Obsługiwane wersje gry** (np. `1.3.1` albo `1.0.0, 1.0.1`),
+   - **Wersja spolszczenia** (np. `v1.2`),
+   - **Autor / współautorzy** oraz **link do paczki** (GameBanana, MediaFire, Google Drive, wątek Discord),
+   - **Zgoda na dystrybucję** w katalogu NX Translate.
+4. **Co dzieje się dalej:**
+   - Opiekun katalogu sprawdza paczkę (wymagany układ `atmosphere/contents/<TitleID>/romfs/...`, bez plików `exefs`).
+   - Lokalnie generowany jest nowy podpisany `catalog.nxt` (Ed25519) oraz plik `<sha256>.nxt`, a skrypt `desktop/publish_gh.py` wysyła na Release `feed` **wyłącznie zaktualizowaną paczkę**.
+   - Gracze nie muszą nic ręcznie pobierać — przy kolejnym otwarciu **`R`** w NX Translate aplikacja wykrywa zmianę manifestu i wyświetla ją w **`[ X ] Aktualizuj wszystkie`** (np. `v1.1 -> v1.2`).
+
+---
+
+## Paczki oczekujące (poza obecnym feedem `romfs`-only)
 Poniższe 11 tytułów z Discorda czeka na osobną obsługę wielo-ID, patchy `exefs`/`.ips` lub potwierdzenie `Title ID`:
 - **Wiele Title ID / regionów:** *Mario + Rabbids Kingdom Battle* (`pogo`), *Mario + Rabbids Sparks of Hope* (`pogo`), *Super Mario 3D All-Stars* (`Gracek`)
 - **Wymagają wsparcia `exefs`/`.ips` lub dodatkowych formatów:** *Chrono Cross* (`talesofmaniac`), *Fire Emblem: Three Houses* (`Niux`), *Tales of Eternia Remastered* (`talesofmaniac`), *Tales of Graces f Remastered* (`talesofmaniac`), *Tales of Symphonia Remastered* (`talesofmaniac`), *Trails in the Sky 2nd Chapter* (`pogo`), *Unicorn Overlord* (`pogo`), *The Legend of Zelda: Tears of the Kingdom 1.4.2/1.4.3* (`pogo`)
 - **Brak potwierdzonego `Title ID`:** *The House in Fata Morgana* (`kofii`)
 
-## Konfiguracja na Nintendo Switch (`NX Translate 0.8.1+`)
-Skopiuj na kartę SD do `switch/NXTranslate/`:
-- `cacert.pem` (zestaw certyfikatów CA)
-- `online.txt`:
-
-```text
-https://github.com/TieruYT/NXTranslate-feed/releases/download/feed
-75e0c3b232e95b03f33368155068d615f171bfb32ef2bb5ec1734ef743efc742
-```
+---
 
 ## Bezpieczeństwo
-- Katalog `catalog.nxt` jest podpisany cyfrowo (**Ed25519**).
-- Każdy plik w paczce jest weryfikowany przez **SHA-256** przed aktywacją.
-- Aplikacja instaluje wyłącznie bezpieczne pliki danych w `romfs/` i nigdy nie nadpisuje istniejących modów użytkownika.
+- Katalog `catalog.nxt` jest podpisany cyfrowo (**Ed25519**) — klucz prywatny nigdy nie opuszcza komputera opiekuna i nie znajduje się w repozytorium.
+- Każdy plik w paczce jest sprawdzany sumą **SHA-256** przed przeniesieniem do `atmosphere/contents/`.
+- NX Translate nigdy nie nadpisuje istniejących modów i pozwala w każdej chwili bezpiecznie cofnąć instalację.
