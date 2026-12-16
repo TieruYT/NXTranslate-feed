@@ -1,0 +1,97 @@
+# NX Translate — Katalog Spolszczeń PL (`feed`)
+
+Opublikowano **32 spolszczeń** (łącznie **3.59 GiB**) — **21** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **11** wymagających potwierdzenia wersji gry.
+
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.8+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+
+## Podsumowanie według autorów
+
+| Autor | Liczba gier | Gotowe (z wersją) | Do potwierdzenia wersji |
+| :--- | :---: | :---: | :---: |
+| **kofii** | 10 | 5 | 5 |
+| **Gracek** | 7 | 6 | 1 |
+| **pogo** | 7 | 7 | 0 |
+| **SianokosyNadBugiem** | 3 | 0 | 3 |
+| **Niux** | 2 | 1 | 1 |
+| **Halliss • port pogo** | 1 | 1 | 0 |
+| **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
+| **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
+
+## Lista opublikowanych spolszczeń
+
+### kofii (10)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Bluey's Quest for the Gold Pen** | `0100EF802631A000` | `ZIP 7f7ac194` | `1.0.2` | 2 | 66.9 MiB | `a714635b05b6….nxt` | [Link](https://www.mediafire.com/folder/3zpq74q45qhgd/Bluey's+Quest+for+the+Gold+Pen) |
+| **Bye Sweet Carole** | `0100D66024594000` | `ZIP 10bf83ee` | ⚠️ brak wersji | 16 | 540.6 MiB | `ce7f68ef2297….nxt` | [Link](https://www.mediafire.com/folder/6f06nthc0gngl/Bye+Sweet+Carole) |
+| **Cabernet** | `0100915020400000` | `ZIP b8364c3f` | `1.1.26` | 6 | 233.6 MiB | `7cd985fe06c8….nxt` | [Link](https://www.mediafire.com/folder/av7nmixinutt3/Cabernet) |
+| **Chained Echoes** | `0100C510166F0000` | `v6 • bez DLC` | ⚠️ brak wersji | 59 | 223.1 MiB | `5180871e775c….nxt` | [Link](https://www.mediafire.com/folder/1szh2fudeaonn/Chained+Echoes) |
+| **Game Center CX Arino's Challenge 1+2 Replay** | `0100FE701B48E000` | `ZIP b82a5ce1` | ⚠️ brak wersji | 1644 | 915.1 MiB | `819f64ede01f….nxt` | [Link](https://www.mediafire.com/folder/pnewnf32ixhcz/RGC+Replay) |
+| **Inscryption** | `010027F017B12000` | `2.1` | `1.41.2` | 1 | 366.1 MiB | `8cf11d449701….nxt` | [Link](https://www.mediafire.com/folder/0x4d1vbsbfw90/Inscryption) |
+| **Mina the Hollower** | `0100DCD01F306000` | `ZIP ed7c4d2c` | `1.0.6` | 2 | 53.7 MiB | `d29510fedbb9….nxt` | [Link](https://www.mediafire.com/folder/ob64tp8y81sqy/Mina+the+Hollower) |
+| **Octopath Traveler II** | `0100A3501946E000` | `v7` | ⚠️ brak wersji | 1 | 15.9 MiB | `c7bb26e4a111….nxt` | [Link](https://www.mediafire.com/folder/m6bujr2vwihpl/Octopath+Traveler+2) |
+| **Professor Layton and the New World of Steam** | `01007E301AA90000` | `ZIP • 6ea1337c` | `1.0.0,1.0.1` | 3 | 468.3 MiB | `362e6f9a49ec….nxt` | [Link](https://www.mediafire.com/folder/0dsukv6arlagr/Professor+Layton+and+the+New+World+of+Steam) |
+| **Signalis** | `0100307018934000` | `ZIP 618531df` | ⚠️ brak wersji | 1 | 77.4 MiB | `9a31cd8d196d….nxt` | [Link](https://www.mediafire.com/folder/ahqvqipvevago/Signalis) |
+
+### Gracek (7)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Animal Crossing: New Horizons** | `01006F8002326000` | `ACNH 303` | `3.0.3` | 23 | 7.7 MiB | `6d3f5bebf0ae….nxt` | [Link](https://gamebanana.com/mods/737052) |
+| **Captain Toad: Treasure Tracker** | `01009BF0072D4000` | `v1.2` | `1.4.0` | 6 | 1.2 MiB | `cb232966cb0b….nxt` | [Link](https://gamebanana.com/mods/742826) |
+| **New Super Mario Bros. U Deluxe** | `0100EA80032EA000` | `ZIP 044946c0` | `1.0.0` | 4 | 54.5 MiB | `b1eeae085626….nxt` | [Link](https://gamebanana.com/mods/739992) |
+| **Super Mario 3D World + Bowser's Fury** | `010028600EBDA000` | `ZIP ece222c3` | `1.0.0` | 6 | 22.1 MiB | `12a0760d54c2….nxt` | [Link](https://gamebanana.com/mods/740017) |
+| **Super Mario Galaxy 2** | `0100FD8022DAA000` | `v1.1` | `1.3.1` | 240 | 48.1 MiB | `3bfac2bbe114….nxt` | [Link](https://gamebanana.com/mods/739839) |
+| **Super Mario Party Jamboree** | `0100965017338000` | `v1.1` | ⚠️ brak wersji | 3 | 7.3 MiB | `0e64e11b6372….nxt` | [Link](https://gamebanana.com/mods/744042) |
+| **Super Mario RPG** | `0100BC0018138000` | `v1.1` | `1.0.0,1.0.1` | 7 | 3.2 MiB | `e55ce7ad6989….nxt` | [Link](https://gamebanana.com/mods/740235) |
+
+### pogo (7)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Luigi's Mansion 2 HD** | `010048701995E000` | `1.0.0` | `1.0.0` | 6 | 17.3 MiB | `8c648c996f3a….nxt` | [Link](https://drive.google.com/drive/folders/1mmUJe-BGwSNDorCMTPt74K1kWzDJEfhu?usp=sharing) |
+| **Luigi's Mansion 3** | `0100DCA0064A6000` | `1.0.0` | `1.4.0` | 1 | 20.3 MiB | `d1d79c180ff4….nxt` | [Link](https://drive.google.com/drive/folders/1OUb2MntZlbf1IYoYcTb6cXouDzFD1lpn?usp=sharing) |
+| **Paper Mario: The Thousand-Year Door** | `0100ECD018EBE000` | `v2.0.1` | `1.0.1` | 96 | 8.7 MiB | `b125c6be32c1….nxt` | [Link](https://drive.google.com/drive/folders/1FfRfWdFQUQ7KLLM8Uv5SIlt_iTiJKOnl?usp=sharing) |
+| **Super Mario Odyssey** | `0100000000010000` | `v1.0.2` | `1.4.1` | 9 | 2.8 MiB | `168aaca21796….nxt` | [Link](https://drive.google.com/drive/folders/1fQJymgfzc8x-Vi92aVyeGswViSXWs-1K?usp=sharing) |
+| **The Legend of Zelda: Echoes of Wisdom** | `01008CF01BAAC000` | `v1.0.3` | `1.1.0` | 159 | 13.3 MiB | `ab75449af24b….nxt` | [Link](https://drive.google.com/drive/folders/1ByDCmwY_omUe0ZKpZy09e5TREtSwzS0N?usp=sharing) |
+| **The Legend of Zelda: Link's Awakening** | `01006BB00C6F0000` | `v1.0.2` | `1.0.1` | 25 | 6.4 MiB | `45a2b6b0cd2d….nxt` | [Link](https://drive.google.com/drive/folders/1eiI31BK-GsnE3leBD3oNGM6SFaiYkxIo?usp=sharing) |
+| **The Legend of Zelda: Skyward Sword HD** | `01002DA013484000` | `v1.2` | `1.0.1` | 36 | 97.4 MiB | `f6337634c92b….nxt` | [Link](https://drive.google.com/file/d/1dcXeWj0TYDhQbJq0HaiT-puebs0WCPvU/view?usp=sharing) |
+
+### SianokosyNadBugiem (3)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Pikmin 3 Deluxe** | `0100F4C009322000` | `ZIP 0dba23b0` | ⚠️ brak wersji | 4 | 8.0 MiB | `aeac5660ca51….nxt` | [Link](https://gamebanana.com/mods/756878) |
+| **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
+| **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
+
+### Niux (2)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Astral Chain** | `01007300020FA000` | `ZIP 111ad94d` | `1.0.1` | 12 | 168.1 MiB | `21111c68a1f4….nxt` | [Link](https://mega.nz/file/gktCjAaZ#-5pI-osrY2CDFbABiBbiFLPYYB5_5ZVknoIct37b240) |
+| **Dragon Quest XI S** | `01006C300E9F0000` | `v0.84` | ⚠️ brak wersji | 1 | 51.2 MiB | `3f1dfa4188cd….nxt` | [Link](https://mega.nz/folder/Z9V1ALCZ#RXTdAhRtk7JiM95bTPCr2A) |
+
+### Halliss • port pogo (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Final Fantasy Resonance [PORT]** | `0100606026F12000` | `1.0.0` | `1.0.1` | 3 | 70.6 MiB | `83170c16fae1….nxt` | [Link](https://drive.google.com/drive/folders/1iYlY_tN2yeg7s3OFUo34A2d1LxVH3F9s?usp=sharing) |
+
+### Kaxus / pogo • grafiki tomx86 (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **The Legend of Zelda: Breath of the Wild** | `01007EF00011E000` | `v4` | `1.9.0` | 8 | 43.5 MiB | `cb7e542a8695….nxt` | [Link](https://drive.google.com/drive/folders/1BYMmnKpOt8jMjxeo3GCPAOa_5p4K6I_Y?usp=sharing) |
+
+### pogo • uwagi i sugestie korekt Chaosik (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Trails in the Sky 1st Chapter** | `01002C9022770000` | `v3-Switch-test3` | ⚠️ brak wersji | 181 | 47.0 MiB | `544e9ed2b49d….nxt` | [Link](https://drive.google.com/drive/folders/1lBrou2BARUG1EyONFX9EeP4494Q10bPt?usp=sharing) |
+
+---
+### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
+- Katalog `catalog.nxt` jest podpisany Ed25519; każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
+- Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
