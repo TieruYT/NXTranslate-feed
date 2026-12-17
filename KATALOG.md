@@ -4,6 +4,8 @@ Opublikowano **43 spolszczenia** (łącznie **4.45 GiB**) — **30** z podaną w
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.6+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
+[11 paczek na kartę SD](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) · [12 profili importera i odnośniki do autorów](https://github.com/TieruYT/NXTranslate-feed/blob/main/IMPORT.md)
+
 ## Nowe gry przez Wi-Fi
 
 Otwórz NX Translate 0.9.6 lub nowszy i naciśnij **R**. Wybierz **Y**, a następnie ponownie **Y**, żeby wyświetlić cały katalog.

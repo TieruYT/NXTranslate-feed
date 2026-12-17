@@ -36,14 +36,15 @@ Every entry displays full author credits, release version, and a direct link to 
 
 ---
 
-## Pending Packages (Outside Current `romfs`-only Feed)
-These packages require multiple title IDs or additional formats.
-- **Multi-ID / multi-region:** *Mario + Rabbids Kingdom Battle* (`pogo`), *Mario + Rabbids Sparks of Hope* (`pogo`), *Super Mario 3D All-Stars* (`Gracek`)
-- **Require `exefs`/`.ips` or extra formats:** *Chrono Cross* (`talesofmaniac`), *Fire Emblem: Three Houses* (`Niux`), *Tales of Eternia Remastered* (`talesofmaniac`), *Tales of Graces f Remastered* (`talesofmaniac`), *Tales of Symphonia Remastered* (`talesofmaniac`), *Trails in the Sky 2nd Chapter* (`pogo`), *Unicorn Overlord* (`pogo`), *The Legend of Zelda: Tears of the Kingdom 1.4.2/1.4.3* (`pogo`)
+## Outside the Wi-Fi catalog
+
+- [11 SD downloads](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099). Four support installation in NX Translate 0.9.9. Seven require manual installation. [Game versions, instructions and credits (Polish)](./SD.md).
+- [ZIP importer and sources (Polish)](./IMPORT.md). Download the original ZIPs directly from the authors. The importer supports 12 profiles. The guide also links to masagrator’s projects.
+- **Zelda** — the SD release ZIP is for game version 1.4.2 only. For 1.4.3 use the importer. Do not mix the files.
 
 ---
 
-## Security
+## Wi-Fi catalog security
 - `catalog-v3.nxt` is signed with **Ed25519**; the private signing seed is kept strictly offline outside Git.
 - Every file is verified against its **SHA-256** digest before activation in `atmosphere/contents/`.
 - Existing user mods are never overwritten, and every installation can be rolled back cleanly.

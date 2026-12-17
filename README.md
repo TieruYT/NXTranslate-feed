@@ -48,14 +48,15 @@ Chcemy, aby każdy autor miał pełną widoczność swojej pracy (autorstwo + be
 
 ---
 
-## Paczki oczekujące (poza obecnym feedem `romfs`-only)
-Poniższe paczki wymagają obsługi kilku identyfikatorów lub dodatkowych formatów.
-- **Wiele Title ID / regionów:** *Mario + Rabbids Kingdom Battle* (`pogo`), *Mario + Rabbids Sparks of Hope* (`pogo`), *Super Mario 3D All-Stars* (`Gracek`)
-- **Wymagają wsparcia `exefs`/`.ips` lub dodatkowych formatów:** *Chrono Cross* (`talesofmaniac`), *Fire Emblem: Three Houses* (`Niux`), *Tales of Eternia Remastered* (`talesofmaniac`), *Tales of Graces f Remastered* (`talesofmaniac`), *Tales of Symphonia Remastered* (`talesofmaniac`), *Trails in the Sky 2nd Chapter* (`pogo`), *Unicorn Overlord* (`pogo`), *The Legend of Zelda: Tears of the Kingdom 1.4.2/1.4.3* (`pogo`)
+## Poza katalogiem Wi-Fi
+
+- [11 paczek na kartę SD](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) — cztery obsługuje NX Translate 0.9.9, siedem wymaga instalacji ręcznej. [Wersje, instrukcje i autorzy](./SD.md).
+- [Importer ZIP i źródła](./IMPORT.md) — dwanaście profili, w tym Zelda 1.4.3. Archiwa pobierasz samodzielnie od autorów. Tutaj znajdziesz także odnośniki do projektów masagratora.
+- **Zelda** — ZIP w wydaniu SD jest tylko do gry 1.4.2. Dla 1.4.3 użyj importera. Nie łącz wersji.
 
 ---
 
-## Bezpieczeństwo
+## Bezpieczeństwo katalogu Wi-Fi
 - Katalog `catalog-v3.nxt` jest podpisany cyfrowo (**Ed25519**) — klucz prywatny nigdy nie opuszcza komputera opiekuna i nie znajduje się w repozytorium.
 - Każdy plik w paczce jest sprawdzany sumą **SHA-256** przed przeniesieniem do `atmosphere/contents/`.
 - NX Translate nigdy nie nadpisuje istniejących modów i pozwala w każdej chwili bezpiecznie cofnąć instalację.
