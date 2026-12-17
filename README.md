@@ -8,6 +8,7 @@ Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla a
 - 📦 **[Pliki katalogu — Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog-v3.nxt` + zweryfikowane paczki `.nxt`)
 - 📝 **[Formularz zgłoszeń i aktualizacji dla autorów (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)**
 - 🎮 **[Aplikacja NX Translate (kod i wydania `.nro`)](https://github.com/TieruYT/NXTranslate)**
+- **[Import z ZIP-a autora](./IMPORT.md)** • 12 profili, w tym Zelda 1.4.3, Bayonetta i Final Fantasy Pixel Remaster.
 
 ---
 

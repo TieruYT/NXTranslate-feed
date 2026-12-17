@@ -8,6 +8,7 @@ Official signed static catalog repository for **[NX Translate](https://github.co
 - 📦 **[Feed Release Assets (`feed`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog-v3.nxt` + verified `.nxt` blobs)
 - 📝 **[Submit a Translation or Update (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)**
 - 🎮 **[NX Translate App & Studio](https://github.com/TieruYT/NXTranslate)**
+- **[Import original ZIPs on PC](./IMPORT.md)** • 12 profiles, including Zelda 1.4.3, Bayonetta and Final Fantasy Pixel Remaster.
 
 ---
 
