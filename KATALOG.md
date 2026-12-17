@@ -13,6 +13,10 @@ W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 41 gier. Wersja 0.
 
 Dziękujemy zespołowi tych trzech spolszczeń. **DekodującySzyfr23** przygotował przekład, **Voxar** korektę, **tomx86** grafiki, a **Antrix** złożył paczki. Źródłem jest [Poketto.pl](https://poketto.pl/).
 
+### Rozpoznawanie IPS poza katalogiem Wi-Fi
+
+**Super Mario Bros. Wonder** ma osobny status w bibliotece. Wersja 1.1.0 używa łatki 1.1.0, a 1.2.0 i 1.2.1 używają łatki 1.2.0. NX Translate sprawdza plik IPS na SD po sumie SHA-256. Instalacja pozostaje ręczna. [Autor i źródło – masagrator, Graj Po Polsku](https://grajpopolsku.pl/forum/viewtopic.php?t=4656#p46660).
+
 ### Łatki na PC poza katalogiem Wi-Fi
 
 [FireRed](https://poketto.pl/pokemon-firered-spolszczenie-0-4/) oraz [LeafGreen](https://poketto.pl/pokemon-leafgreen-spolszczenie/) w wydaniu 0.4 są łatkami XDelta. Przekład przygotowali Dark Archon i Voxar, port Antrix, grafiki tomx86. [Instrukcja dla PC](https://github.com/TieruYT/NXTranslate/blob/main/docs/pokemon-delta.md) opisuje tworzenie prywatnej paczki z własnych danych gry.
