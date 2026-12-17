@@ -1,12 +1,23 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **38 spolszczeń** (łącznie **3.92 GiB**) — **26** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
+Opublikowano **41 spolszczeń** (łącznie **4.30 GiB**) — **29** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
 
-> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.5+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.6+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
 ## Pokémon na Nintendo Switch
 
-W NX Translate **0.9.5** naciśnij **R**, aby pobrać katalog 38 gier. Poprzednie wersje aplikacji zachowują dostęp do 34 gier.
+W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 41 gier. Wersja 0.9.5 zachowuje dostęp do 38 gier, a poprzednie wersje do 34.
+
+- [Pokémon Legends: Arceus](https://poketto.pl/pokemon-legends-arceus-spolszczenie/) wymaga gry **1.1.1**. Wydanie **a7** zawiera 292 pliki.
+- [Pokémon Scarlet](https://poketto.pl/pokemon-scarlet-spolszczenie/) i [Pokémon Violet](https://poketto.pl/pokemon-violet-spolszczenie/) wymagają gry **4.0.0**. Dla każdej gry wybraliśmy standardowe wydanie **a0** z tekstami obu DLC. Wariant Paradox pozostaje dostępny u autorów.
+
+Dziękujemy zespołowi tych trzech spolszczeń. **DekodującySzyfr23** przygotował przekład, **Voxar** korektę, **tomx86** grafiki, a **Antrix** złożył paczki. Źródłem jest [Poketto.pl](https://poketto.pl/).
+
+### Łatki na PC poza katalogiem Wi-Fi
+
+[FireRed](https://poketto.pl/pokemon-firered-spolszczenie-0-4/) oraz [LeafGreen](https://poketto.pl/pokemon-leafgreen-spolszczenie/) w wydaniu 0.4 są łatkami XDelta. Przekład przygotowali Dark Archon i Voxar, port Antrix, grafiki tomx86. [Instrukcja dla PC](https://github.com/TieruYT/NXTranslate/blob/main/docs/pokemon-delta.md) opisuje tworzenie prywatnej paczki z własnych danych gry.
+
+### Wcześniejsze wydania Pokémon
 
 - [Sword](https://poketto.pl/pokemon-sword-spolszczenie/) i [Shield](https://poketto.pl/pokemon-shield-spolszczenie/) w wydaniu **b2** są przeznaczone do gry **1.3.2**. Według instrukcji działają także z DLC.
 - [Let’s Go, Pikachu!](https://poketto.pl/pokemon-lets-go-pikachu-spolszczenie/) i [Let’s Go, Eevee!](https://poketto.pl/pokemon-lets-go-eevee-spolszczenie/) w wydaniu **c05** wymagają wersji gry **1.0.2**.
@@ -29,6 +40,7 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **kofii** | 10 | 5 | 5 |
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
+| **DekodującySzyfr23, tomx86, Antrix, Voxar** | 3 | 3 | 0 |
 | **SianokosyNadBugiem** | 3 | 0 | 3 |
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Senti** | 2 | 2 | 0 |
@@ -79,6 +91,14 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **The Legend of Zelda: Echoes of Wisdom** | `01008CF01BAAC000` | `v1.0.3` | `1.1.0` | 159 | 13.3 MiB | `ab75449af24b….nxt` | [Link](https://drive.google.com/drive/folders/1ByDCmwY_omUe0ZKpZy09e5TREtSwzS0N?usp=sharing) |
 | **The Legend of Zelda: Link's Awakening** | `01006BB00C6F0000` | `v1.0.2` | `1.0.1` | 25 | 6.4 MiB | `45a2b6b0cd2d….nxt` | [Link](https://drive.google.com/drive/folders/1eiI31BK-GsnE3leBD3oNGM6SFaiYkxIo?usp=sharing) |
 | **The Legend of Zelda: Skyward Sword HD** | `01002DA013484000` | `v1.2` | `1.0.1` | 36 | 97.4 MiB | `f6337634c92b….nxt` | [Link](https://drive.google.com/file/d/1dcXeWj0TYDhQbJq0HaiT-puebs0WCPvU/view?usp=sharing) |
+
+### DekodującySzyfr23, tomx86, Antrix, Voxar (3)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Pokémon Legends: Arceus** | `01001F5010DFA000` | `a7` | `1.1.1` | 292 | 32.4 MiB | `4d2563c5610b….nxt` | [Link](https://poketto.pl/pokemon-legends-arceus-spolszczenie/) |
+| **Pokémon Scarlet** | `0100A3D008C5C000` | `a0` | `4.0.0` | 980 | 175.5 MiB | `f447ceb19ab3….nxt` | [Link](https://poketto.pl/pokemon-scarlet-spolszczenie/) |
+| **Pokémon Violet** | `01008F6008C5E000` | `a0` | `4.0.0` | 980 | 175.5 MiB | `8f20200721ad….nxt` | [Link](https://poketto.pl/pokemon-violet-spolszczenie/) |
 
 ### SianokosyNadBugiem (3)
 
@@ -141,7 +161,7 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
-- Katalog `catalog-v2.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
+- Katalog `catalog-v3.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
 
 ### Podziękowania i źródła

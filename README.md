@@ -5,7 +5,7 @@
 Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla aplikacji **[NX Translate](https://github.com/TieruYT/NXTranslate)** (od wersji `0.8.1`). Dzięki niemu konsola pobiera, weryfikuje i aktualizuje spolszczenia bezpośrednio przez Wi-Fi — bez komputera i bez ręcznego kopiowania plików.
 
 - 📋 **[Pełna lista opublikowanych spolszczeń wg autorów (KATALOG.md)](./KATALOG.md)**
-- 📦 **[Pliki katalogu — Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog-v2.nxt` + zweryfikowane paczki `.nxt`)
+- 📦 **[Pliki katalogu — Release `feed`](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog-v3.nxt` + zweryfikowane paczki `.nxt`)
 - 📝 **[Formularz zgłoszeń i aktualizacji dla autorów (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)**
 - 🎮 **[Aplikacja NX Translate (kod i wydania `.nro`)](https://github.com/TieruYT/NXTranslate)**
 
@@ -14,7 +14,7 @@ Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla a
 ## Jak używać na Nintendo Switch (dla graczy)
 
 1. Pobierz [najnowszą wersję NX Translate](https://github.com/TieruYT/NXTranslate/releases/latest). Od 0.8.3 wystarczy jeden plik NRO w `sdmc:/switch/`.
-2. Od **0.9.5** katalog zawiera **38 gier**, w tym [cztery spolszczenia Pokémon](./KATALOG.md#pokémon-na-nintendo-switch). Starsze wydania pobierają `catalog.nxt` z 34 grami. Bravely Default II wymaga wersji 1.0.0 i języka English. The House in Fata Morgana ma nieustaloną wersję docelową. Od 0.9.3 możesz uruchomić próbę przez **A → X** przy wybranej grze.
+2. Od **0.9.6** katalog zawiera **41 gier**, w tym [siedem spolszczeń Pokémon](./KATALOG.md#pokémon-na-nintendo-switch). Wersja 0.9.5 ma 38 gier. Starsze wydania pobierają `catalog.nxt` z 34 grami. Bravely Default II wymaga wersji 1.0.0 i języka English. The House in Fata Morgana ma nieustaloną wersję docelową. Od 0.9.3 możesz uruchomić próbę przez **A → X** przy wybranej grze.
 3. Zamknij gry, uruchom **dowolną grę z przytrzymanym `R`**, otwórz **NX Translate** w hbmenu i naciśnij **`R`**.
 4. Na ekranie **Dashboardu**:
    - **`A` (`Spolszcz wszystkie`)** — pobiera i instaluje wszystkie zgodne spolszczenia dla Twoich gier.
@@ -42,7 +42,7 @@ Chcemy, aby każdy autor miał pełną widoczność swojej pracy (autorstwo + be
    - **Zgoda na dystrybucję** w katalogu NX Translate.
 4. **Co dzieje się dalej:**
    - Opiekun katalogu sprawdza paczkę (wymagany układ `atmosphere/contents/<TitleID>/romfs/...`, bez plików `exefs`).
-   - Lokalnie generowany jest nowy podpisany `catalog-v2.nxt` (Ed25519) oraz plik `<sha256>.nxt`, a skrypt `desktop/publish_gh.py` wysyła na Release `feed` zmienioną paczkę oraz nowy indeks.
+   - Lokalnie generowany jest nowy podpisany `catalog-v3.nxt` (Ed25519) oraz plik `<sha256>.nxt`, a skrypt `desktop/publish_gh.py` wysyła na Release `feed` zmienioną paczkę oraz nowy indeks.
    - Gracze nie muszą nic ręcznie pobierać — przy kolejnym otwarciu **`R`** w NX Translate aplikacja wykrywa zmianę manifestu i wyświetla ją w **`[ X ] Aktualizuj wszystkie`** (np. `v1.1 -> v1.2`).
 
 ---
@@ -55,6 +55,6 @@ Poniższe paczki wymagają obsługi kilku identyfikatorów lub dodatkowych forma
 ---
 
 ## Bezpieczeństwo
-- Katalog `catalog-v2.nxt` jest podpisany cyfrowo (**Ed25519**) — klucz prywatny nigdy nie opuszcza komputera opiekuna i nie znajduje się w repozytorium.
+- Katalog `catalog-v3.nxt` jest podpisany cyfrowo (**Ed25519**) — klucz prywatny nigdy nie opuszcza komputera opiekuna i nie znajduje się w repozytorium.
 - Każdy plik w paczce jest sprawdzany sumą **SHA-256** przed przeniesieniem do `atmosphere/contents/`.
 - NX Translate nigdy nie nadpisuje istniejących modów i pozwala w każdej chwili bezpiecznie cofnąć instalację.
