@@ -13,9 +13,15 @@ W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 41 gier. Wersja 0.
 
 Dziękujemy zespołowi tych trzech spolszczeń. **DekodującySzyfr23** przygotował przekład, **Voxar** korektę, **tomx86** grafiki, a **Antrix** złożył paczki. Źródłem jest [Poketto.pl](https://poketto.pl/).
 
-### Rozpoznawanie IPS poza katalogiem Wi-Fi
+### Instalacja i cofanie IPS poza katalogiem Wi-Fi
 
-**Super Mario Bros. Wonder** ma osobny status w bibliotece. Wersja 1.1.0 używa łatki 1.1.0, a 1.2.0 i 1.2.1 używają łatki 1.2.0. NX Translate sprawdza plik IPS na SD po sumie SHA-256. Instalacja pozostaje ręczna. [Autor i źródło – masagrator, Graj Po Polsku](https://grajpopolsku.pl/forum/viewtopic.php?t=4656#p46660).
+Od **0.9.7** **Super Mario Bros. Wonder** może korzystać z polskich tekstów wbudowanych w grę. Obie łatki IPS32 przygotował [masagrator na Graj Po Polsku](https://grajpopolsku.pl/forum/viewtopic.php?t=4656#p46660). Są wbudowane w NRO i działają offline.
+
+1. Zamknij grę. W bibliotece NX Translate wybierz okładkę Wonder i naciśnij **A**.
+2. Sprawdź wersję i potwierdź przyciskiem **A** lub anuluj przez **B**. Do gry **1.1.0** program wybierze łatkę **1.1.0**, a do **1.2.0 i 1.2.1** łatkę **1.2.0**. Inne wersje, w tym 1.0.0, są zablokowane.
+3. Uruchom grę ponownie. Aby wyłączyć łatkę, zamknij grę i na tej samej okładce wybierz **A → Cofnij IPS → A**. Po zmianie wersji gry najpierw cofnij starą łatkę, jeśli aplikacja o to poprosi.
+
+NX Translate przenosi własny folder między `atmosphere/exefs_patches/NXTranslate-WonderPL` i `switch/NXTranslate/ips/Wonder-<wersja łatki>`. Ręczne instalacje są tylko do odczytu. Zmodyfikowany folder blokuje cofanie. IPS działa osobno od „Spolszcz wszystkie”.
 
 ### Łatki na PC poza katalogiem Wi-Fi
 
