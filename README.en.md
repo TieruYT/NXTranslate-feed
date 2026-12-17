@@ -13,15 +13,8 @@ Official signed static catalog repository for **[NX Translate](https://github.co
 
 ## Using on Nintendo Switch (Players)
 
-1. Download **NX Translate (`0.8.2+`)** from [TieruYT/NXTranslate/releases](https://github.com/TieruYT/NXTranslate/releases).
-2. Place these files in `sdmc:/switch/NXTranslate/` on your SD card:
-   - `NXTranslate.nro`
-   - `cacert.pem` (Mozilla root CA bundle for HTTPS)
-   - `online.txt`:
-     ```text
-     https://github.com/TieruYT/NXTranslate-feed/releases/download/feed
-     75e0c3b232e95b03f33368155068d615f171bfb32ef2bb5ec1734ef743efc742
-     ```
+1. Download the [latest NX Translate release](https://github.com/TieruYT/NXTranslate/releases/latest). Starting with 0.8.3, place just the NRO in `sdmc:/switch/`.
+2. The catalog has 34 games. Bravely Default II targets 1.0.0 with English selected. The House in Fata Morgana has no confirmed target version. For a single trial in 0.9.3 or later, press **A → X** on its cover.
 3. Close games, hold **`R`** while launching any game to open hbmenu with full RAM, start **NX Translate**, and press **`R`**.
 4. From the **Dashboard**:
    - **`A` (`Install all`)** — downloads and installs all exact-version matches for your library.
@@ -43,10 +36,9 @@ Every entry displays full author credits, release version, and a direct link to 
 ---
 
 ## Pending Packages (Outside Current `romfs`-only Feed)
-Eleven additional titles await dedicated multi-TitleID handling, `exefs`/`.ips` patch support, or `Title ID` verification:
+These packages require multiple title IDs or additional formats.
 - **Multi-ID / multi-region:** *Mario + Rabbids Kingdom Battle* (`pogo`), *Mario + Rabbids Sparks of Hope* (`pogo`), *Super Mario 3D All-Stars* (`Gracek`)
 - **Require `exefs`/`.ips` or extra formats:** *Chrono Cross* (`talesofmaniac`), *Fire Emblem: Three Houses* (`Niux`), *Tales of Eternia Remastered* (`talesofmaniac`), *Tales of Graces f Remastered* (`talesofmaniac`), *Tales of Symphonia Remastered* (`talesofmaniac`), *Trails in the Sky 2nd Chapter* (`pogo`), *Unicorn Overlord* (`pogo`), *The Legend of Zelda: Tears of the Kingdom 1.4.2/1.4.3* (`pogo`)
-- **Missing confirmed `Title ID`:** *The House in Fata Morgana* (`kofii`)
 
 ---
 

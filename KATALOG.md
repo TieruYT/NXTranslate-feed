@@ -1,8 +1,15 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **32 spolszczeń** (łącznie **3.59 GiB**) — **21** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **11** wymagających potwierdzenia wersji gry.
+W katalogu są **34 spolszczenia** (łącznie **3.64 GiB**) — **22** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.8+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+
+## Dodano 17 grudnia 2026
+
+- [Bravely Default II](https://bazarowespolszczenia.pl/gra/bravely_default_ii) od **oktopoganini**, spolszczenie 1.1.0 dla gry 1.0.0. Wybierz English. Wersja z aktualizacjami wymaga potwierdzenia.
+- [The House in Fata Morgana](https://bazarowespolszczenia.pl/gra/the_house_in_fata_morgana) od **kofii12345**, wydanie angielskie Dreams of the Revenants Edition. Brak podanej wersji gry. W NX Translate 0.9.3 lub nowszym wybierz okładkę i naciśnij **A**, potem **X** na ekranie próby.
+
+W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły test instalacji i cofania na symulowanej karcie SD. Działanie w grze na konsoli pozostaje do sprawdzenia.
 
 ## Podsumowanie według autorów
 
@@ -15,6 +22,8 @@ Opublikowano **32 spolszczeń** (łącznie **3.59 GiB**) — **21** z potwierdzo
 | **Niux** | 2 | 1 | 1 |
 | **Halliss • port pogo** | 1 | 1 | 0 |
 | **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
+| **kofii12345** | 1 | 0 | 1 |
+| **oktopoganini** | 1 | 1 | 0 |
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
 
 ## Lista opublikowanych spolszczeń
@@ -85,6 +94,18 @@ Opublikowano **32 spolszczeń** (łącznie **3.59 GiB**) — **21** z potwierdzo
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **The Legend of Zelda: Breath of the Wild** | `01007EF00011E000` | `v4` | `1.9.0` | 8 | 43.5 MiB | `cb7e542a8695….nxt` | [Link](https://drive.google.com/drive/folders/1BYMmnKpOt8jMjxeo3GCPAOa_5p4K6I_Y?usp=sharing) |
 
+### kofii12345 (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **The House in Fata Morgana: Dreams of the Revenants Edition** | `010016101100A000` | `v1 • teksty` | ⚠️ brak wersji | 3 | 37.8 MiB | `ca781bce7d0c….nxt` | [Link](https://www.mediafire.com/folder/30zrvo0pxv0pl/House+in+Fata+Morgana) |
+
+### oktopoganini (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Bravely Default II** | `01006DC010326000` | `1.1.0 • English` | `1.0.0` | 1 | 19.4 MiB | `0b2c76762b2d….nxt` | [Link](https://drive.google.com/drive/folders/1NMyvsLeR7tPUqs5yZ7yjpVcZeGdC56bO?usp=sharing) |
+
 ### pogo • uwagi i sugestie korekt Chaosik (1)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
@@ -95,3 +116,7 @@ Opublikowano **32 spolszczeń** (łącznie **3.59 GiB**) — **21** z potwierdzo
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
 - Katalog `catalog.nxt` jest podpisany Ed25519; każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
+
+### Podziękowania i źródła
+
+Dziękujemy autorom i testerom z [Bazarowych Spolszczeń](https://bazarowespolszczenia.pl/) oraz [serwera Discord](https://discord.com/invite/MtkRVHJ6g3).

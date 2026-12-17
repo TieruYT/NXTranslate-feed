@@ -13,15 +13,8 @@ Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla a
 
 ## Jak używać na Nintendo Switch (dla graczy)
 
-1. Pobierz najnowszą wersję **NX Translate (`0.8.2+`)** z [TieruYT/NXTranslate/releases](https://github.com/TieruYT/NXTranslate/releases).
-2. Umieść na karcie SD w katalogu `sdmc:/switch/NXTranslate/`:
-   - `NXTranslate.nro`
-   - `cacert.pem` (certyfikaty CA do połączeń HTTPS)
-   - `online.txt` o treści:
-     ```text
-     https://github.com/TieruYT/NXTranslate-feed/releases/download/feed
-     75e0c3b232e95b03f33368155068d615f171bfb32ef2bb5ec1734ef743efc742
-     ```
+1. Pobierz [najnowszą wersję NX Translate](https://github.com/TieruYT/NXTranslate/releases/latest). Od 0.8.3 wystarczy jeden plik NRO w `sdmc:/switch/`.
+2. W katalogu są 34 gry. Bravely Default II wymaga wersji 1.0.0 i języka English. The House in Fata Morgana ma nieustaloną wersję docelową. Od 0.9.3 możesz uruchomić próbę przez **A → X** przy wybranej grze.
 3. Zamknij gry, uruchom **dowolną grę z przytrzymanym `R`**, otwórz **NX Translate** w hbmenu i naciśnij **`R`**.
 4. Na ekranie **Dashboardu**:
    - **`A` (`Spolszcz wszystkie`)** — pobiera i instaluje wszystkie zgodne spolszczenia dla Twoich gier.
@@ -55,10 +48,9 @@ Chcemy, aby każdy autor miał pełną widoczność swojej pracy (autorstwo + be
 ---
 
 ## Paczki oczekujące (poza obecnym feedem `romfs`-only)
-Poniższe 11 tytułów z Discorda czeka na osobną obsługę wielo-ID, patchy `exefs`/`.ips` lub potwierdzenie `Title ID`:
+Poniższe paczki wymagają obsługi kilku identyfikatorów lub dodatkowych formatów.
 - **Wiele Title ID / regionów:** *Mario + Rabbids Kingdom Battle* (`pogo`), *Mario + Rabbids Sparks of Hope* (`pogo`), *Super Mario 3D All-Stars* (`Gracek`)
 - **Wymagają wsparcia `exefs`/`.ips` lub dodatkowych formatów:** *Chrono Cross* (`talesofmaniac`), *Fire Emblem: Three Houses* (`Niux`), *Tales of Eternia Remastered* (`talesofmaniac`), *Tales of Graces f Remastered* (`talesofmaniac`), *Tales of Symphonia Remastered* (`talesofmaniac`), *Trails in the Sky 2nd Chapter* (`pogo`), *Unicorn Overlord* (`pogo`), *The Legend of Zelda: Tears of the Kingdom 1.4.2/1.4.3* (`pogo`)
-- **Brak potwierdzonego `Title ID`:** *The House in Fata Morgana* (`kofii`)
 
 ---
 
