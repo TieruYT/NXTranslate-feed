@@ -5,7 +5,7 @@
 Official signed static catalog repository for **[NX Translate](https://github.com/TieruYT/NXTranslate)** (`0.8.1+`) on modded Nintendo Switch consoles (Atmosphère). It enables direct Wi-Fi downloading, SHA-256 verification, and one-click updates without a PC.
 
 - 📋 **[Full Published Catalog by Author (KATALOG.md)](./KATALOG.md)**
-- 📦 **[Feed Release Assets (`feed`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog.nxt` + verified `.nxt` blobs)
+- 📦 **[Feed Release Assets (`feed`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/feed)** (`catalog-v2.nxt` + verified `.nxt` blobs)
 - 📝 **[Submit a Translation or Update (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)**
 - 🎮 **[NX Translate App & Studio](https://github.com/TieruYT/NXTranslate)**
 
@@ -14,7 +14,7 @@ Official signed static catalog repository for **[NX Translate](https://github.co
 ## Using on Nintendo Switch (Players)
 
 1. Download the [latest NX Translate release](https://github.com/TieruYT/NXTranslate/releases/latest). Starting with 0.8.3, place just the NRO in `sdmc:/switch/`.
-2. The catalog has 34 games. Bravely Default II targets 1.0.0 with English selected. The House in Fata Morgana has no confirmed target version. For a single trial in 0.9.3 or later, press **A → X** on its cover.
+2. Version **0.9.5** includes **38 games**, including [four Pokémon translations](./KATALOG.md#pokémon-na-nintendo-switch). Older clients use the 34-game `catalog.nxt`. Bravely Default II targets 1.0.0 with English selected. The House in Fata Morgana has no confirmed target version. For a single trial in 0.9.3 or later, press **A → X** on its cover.
 3. Close games, hold **`R`** while launching any game to open hbmenu with full RAM, start **NX Translate**, and press **`R`**.
 4. From the **Dashboard**:
    - **`A` (`Install all`)** — downloads and installs all exact-version matches for your library.
@@ -31,7 +31,7 @@ Every entry displays full author credits, release version, and a direct link to 
 1. Check your title's current status in **[KATALOG.md](./KATALOG.md)** (entries marked `⚠️ brak wersji` are visible in the catalog but excluded from batch install until an exact game version is confirmed).
 2. Open **[New Issue](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** and select **Zgłoszenie / aktualizacja spolszczenia PL**.
 3. Fill in the game title, 16-char **`Title ID`**, verified **game version(s)**, **release version**, **author credit**, **download/source link** (`atmosphere/contents/<TitleID>/romfs/...` layout), and distribution consent.
-4. Once verified, the maintainer signs an updated `catalog.nxt` (Ed25519) locally and uploads only the changed `.nxt` blob to the `feed` release. Players on Switch immediately see the update under **`[ X ] Update all`**.
+4. Once verified, the maintainer signs an updated `catalog-v2.nxt` (Ed25519) locally and uploads the updated index and the changed `.nxt` blob to the `feed` release. Players on Switch immediately see the update under **`[ X ] Update all`**.
 
 ---
 
@@ -43,6 +43,6 @@ These packages require multiple title IDs or additional formats.
 ---
 
 ## Security
-- `catalog.nxt` is signed with **Ed25519**; the private signing seed is kept strictly offline outside Git.
+- `catalog-v2.nxt` is signed with **Ed25519**; the private signing seed is kept strictly offline outside Git.
 - Every file is verified against its **SHA-256** digest before activation in `atmosphere/contents/`.
 - Existing user mods are never overwritten, and every installation can be rolled back cleanly.

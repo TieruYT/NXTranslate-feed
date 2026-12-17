@@ -1,8 +1,19 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-W katalogu są **34 spolszczenia** (łącznie **3.64 GiB**) — **22** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
+Opublikowano **38 spolszczeń** (łącznie **3.92 GiB**) — **26** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
 
-> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.8+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.5+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+
+## Pokémon na Nintendo Switch
+
+W NX Translate **0.9.5** naciśnij **R**, aby pobrać katalog 38 gier. Poprzednie wersje aplikacji zachowują dostęp do 34 gier.
+
+- [Sword](https://poketto.pl/pokemon-sword-spolszczenie/) i [Shield](https://poketto.pl/pokemon-shield-spolszczenie/) w wydaniu **b2** są przeznaczone do gry **1.3.2**. Według instrukcji działają także z DLC.
+- [Let’s Go, Pikachu!](https://poketto.pl/pokemon-lets-go-pikachu-spolszczenie/) i [Let’s Go, Eevee!](https://poketto.pl/pokemon-lets-go-eevee-spolszczenie/) w wydaniu **c05** wymagają wersji gry **1.0.2**.
+
+Za tłumaczenie odpowiada **DekodującySzyfr23**, za grafiki **tomx86**, a za złożenie paczek **Antrix**. Korektę przygotowali **Senti** (Sword i Shield) oraz **Sajter** (obie gry Let’s Go). Dziękujemy zespołowi i [Poketto.pl](https://poketto.pl/) za udostępnienie informacji o projektach.
+
+To wersje testowe. Sprawdziliśmy instalację i cofanie na symulowanej karcie SD. Jeśli widzisz **Wgrano ręcznie**, pliki już pasują do paczki. NX Translate pozostawi je na miejscu.
 
 ## Dodano 17 grudnia 2026
 
@@ -19,6 +30,8 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
 | **SianokosyNadBugiem** | 3 | 0 | 3 |
+| **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
+| **DekodującySzyfr23, tomx86, Antrix, Senti** | 2 | 2 | 0 |
 | **Niux** | 2 | 1 | 1 |
 | **Halliss • port pogo** | 1 | 1 | 0 |
 | **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
@@ -75,6 +88,20 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
 | **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
 
+### DekodującySzyfr23, tomx86, Antrix, Sajter (2)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Pokémon: Let’s Go, Eevee!** | `0100187003A36000` | `c05` | `1.0.2` | 484 | 40.4 MiB | `62d932eca80e….nxt` | [Link](https://poketto.pl/pokemon-lets-go-eevee-spolszczenie/) |
+| **Pokémon: Let’s Go, Pikachu!** | `010003F003A34000` | `c05` | `1.0.2` | 484 | 40.4 MiB | `5637b2be3c65….nxt` | [Link](https://poketto.pl/pokemon-lets-go-pikachu-spolszczenie/) |
+
+### DekodującySzyfr23, tomx86, Antrix, Senti (2)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Pokémon Shield** | `01008DB008C2C000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `333a2201f818….nxt` | [Link](https://poketto.pl/pokemon-shield-spolszczenie/) |
+| **Pokémon Sword** | `0100ABF008968000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `ee5456a4fe68….nxt` | [Link](https://poketto.pl/pokemon-sword-spolszczenie/) |
+
 ### Niux (2)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
@@ -114,9 +141,11 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
-- Katalog `catalog.nxt` jest podpisany Ed25519; każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
+- Katalog `catalog-v2.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
 
 ### Podziękowania i źródła
 
 Dziękujemy autorom i testerom z [Bazarowych Spolszczeń](https://bazarowespolszczenia.pl/) oraz [serwera Discord](https://discord.com/invite/MtkRVHJ6g3).
+
+Dziękujemy też twórcom polskich wersji Pokémon. Opisy i źródła paczek znajdziesz na [Poketto.pl](https://poketto.pl/).
