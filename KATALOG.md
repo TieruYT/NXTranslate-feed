@@ -1,10 +1,16 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **43 spolszczenia** (łącznie **4.45 GiB**) — **30** z podaną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **13** wymagających potwierdzenia wersji gry.
+Opublikowano **44 spolszczenia** (łącznie **4.47 GiB**) — **30** z podaną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
-> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.6+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.11.0+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
 [11 paczek na kartę SD](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) · [12 profili importera i odnośniki do autorów](https://github.com/TieruYT/NXTranslate-feed/blob/main/IMPORT.md)
+
+## Nowość w 0.11.0
+
+**Legacy of Kain: Soul Reaver 1&2 Remastered** dołącza do katalogu jako 44. gra. Tłumaczenie PC przygotowała [Grupa Polonizacyjna Nosgothica](https://github.com/Grupa-Polonizacyjna-Nosgothica/sr-remaster-pl) ([wesprzyj autorów](https://ko-fi.com/veritaware)), a port na Switcha przygotował **Tieru**. Paczka zawiera licencję MIT, polskie menu, napisy, czcionki i grafiki. Dubbing pozostaje angielski.
+
+Ustaw język konsoli i napisy w grze na **English**. W bibliotece wybierz okładkę i naciśnij **A → X** po przeczytaniu ostrzeżenia. Numer testowanej wersji gry jest nieznany, więc „Spolszcz wszystkie” pomija tę paczkę. Jeśli masz już ręczną instalację, aplikacja jej nie nadpisze. W zgłoszeniu błędu podaj numer wersji z menu HOME (przycisk **+**).
 
 ## Nowe gry przez Wi-Fi
 
@@ -75,6 +81,12 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
 
 ## Lista opublikowanych spolszczeń
+
+### Nosgothica • port Switch: Tieru (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+|---|---|---|---|---:|---:|---|---|
+| **Legacy of Kain: Soul Reaver 1&2 Remastered** | `010079901C898000` | Test 1 | ⚠️ brak wersji | 1724 | 22.8 MiB | `43a87a1d0c47` | [Nosgothica](https://github.com/Grupa-Polonizacyjna-Nosgothica/sr-remaster-pl) |
 
 ### kofii (10)
 
@@ -196,7 +208,7 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
-- Katalog `catalog-v3.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
+- Katalog `catalog-v4.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
 
 ### Podziękowania i źródła
