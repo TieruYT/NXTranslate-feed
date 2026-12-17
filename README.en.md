@@ -14,7 +14,7 @@ Official signed static catalog repository for **[NX Translate](https://github.co
 ## Using on Nintendo Switch (Players)
 
 1. Download the [latest NX Translate release](https://github.com/TieruYT/NXTranslate/releases/latest). Starting with 0.8.3, place just the NRO in `sdmc:/switch/`.
-2. Version **0.9.6** includes **41 games**, including [seven Pokémon translations](./KATALOG.md#pokémon-na-nintendo-switch). Version 0.9.5 retains 38 games. Earlier clients use the 34-game `catalog.nxt`. Bravely Default II targets 1.0.0 with English selected. The House in Fata Morgana has no confirmed target version. For a single trial in 0.9.3 or later, press **A → X** on its cover.
+2. Version **0.9.6** includes **43 games**, including [seven Pokémon translations](./KATALOG.md#pokémon-na-nintendo-switch). Version 0.9.5 retains 38 games. Earlier clients use the 34-game `catalog.nxt`. Bravely Default II targets 1.0.0 with English selected. The House in Fata Morgana has no confirmed target version. For a single trial in 0.9.3 or later, press **A → X** on its cover.
 3. Close games, hold **`R`** while launching any game to open hbmenu with full RAM, start **NX Translate**, and press **`R`**.
 4. From the **Dashboard**:
    - **`A` (`Install all`)** — downloads and installs all exact-version matches for your library.

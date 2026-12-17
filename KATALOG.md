@@ -1,12 +1,21 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **41 spolszczeń** (łącznie **4.30 GiB**) — **29** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **12** wymagających potwierdzenia wersji gry.
+Opublikowano **43 spolszczenia** (łącznie **4.45 GiB**) — **30** z podaną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **13** wymagających potwierdzenia wersji gry.
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.9.6+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
+## Nowe gry przez Wi-Fi
+
+Otwórz NX Translate 0.9.6 lub nowszy i naciśnij **R**. Wybierz **Y**, a następnie ponownie **Y**, żeby wyświetlić cały katalog.
+
+- **[Mario & Luigi: Brothership](https://grajpopolsku.pl/forum/viewtopic.php?t=4834)** — ghostek, wydanie v2. Wymaga gry **1.0.0** i języka English (USA).
+- **[Crisis Core: Final Fantasy VII Reunion](https://grajpopolsku.pl/download/crisis-core-final-fantasy-vii-reunion/)** — CosmoFF (Em, Robin), port na Switcha MasaGratoR, wydanie v1.01. Wersja docelowa gry pozostaje nieznana. Użyj indywidualnej próby **A → X** po sprawdzeniu ostrzeżenia.
+
+Obie paczki przeszły test pobrania, instalacji, kontroli plików i cofania na symulowanej karcie SD w klientach 0.9.6–0.9.9. Nie sprawdziliśmy ich działania w grze na konsoli.
+
 ## Pokémon na Nintendo Switch
 
-W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 41 gier. Wersja 0.9.5 zachowuje dostęp do 38 gier, a poprzednie wersje do 34.
+W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 43 gier. Wersja 0.9.5 zachowuje dostęp do 38 gier, a poprzednie wersje do 34.
 
 - [Pokémon Legends: Arceus](https://poketto.pl/pokemon-legends-arceus-spolszczenie/) wymaga gry **1.1.1**. Wydanie **a7** zawiera 292 pliki.
 - [Pokémon Scarlet](https://poketto.pl/pokemon-scarlet-spolszczenie/) i [Pokémon Violet](https://poketto.pl/pokemon-violet-spolszczenie/) wymagają gry **4.0.0**. Dla każdej gry wybraliśmy standardowe wydanie **a0** z tekstami obu DLC. Wariant Paradox pozostaje dostępny u autorów.
@@ -55,6 +64,8 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Senti** | 2 | 2 | 0 |
 | **Niux** | 2 | 1 | 1 |
+| **CosmoFF (Em, Robin) • port Switch: MasaGratoR** | 1 | 0 | 1 |
+| **ghostek** | 1 | 1 | 0 |
 | **Halliss • port pogo** | 1 | 1 | 0 |
 | **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
 | **kofii12345** | 1 | 0 | 1 |
@@ -138,6 +149,18 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Astral Chain** | `01007300020FA000` | `ZIP 111ad94d` | `1.0.1` | 12 | 168.1 MiB | `21111c68a1f4….nxt` | [Link](https://mega.nz/file/gktCjAaZ#-5pI-osrY2CDFbABiBbiFLPYYB5_5ZVknoIct37b240) |
 | **Dragon Quest XI S** | `01006C300E9F0000` | `v0.84` | ⚠️ brak wersji | 1 | 51.2 MiB | `3f1dfa4188cd….nxt` | [Link](https://mega.nz/folder/Z9V1ALCZ#RXTdAhRtk7JiM95bTPCr2A) |
+
+### CosmoFF (Em, Robin) • port Switch: MasaGratoR (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Crisis Core: Final Fantasy VII Reunion** | `01004BC0166CC000` | `v1.01` | ⚠️ brak wersji | 1 | 148.4 MiB | `bfe779134855….nxt` | [Link](https://grajpopolsku.pl/download/crisis-core-final-fantasy-vii-reunion/) |
+
+### ghostek (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Mario & Luigi: Brothership** | `01006D0017F7A000` | `v2` | `1.0.0` | 3 | 9.4 MiB | `2392ece13b6d….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=4834) |
 
 ### Halliss • port pogo (1)
 

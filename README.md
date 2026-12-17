@@ -14,7 +14,7 @@ Oficjalne repozytorium podpisanego katalogu spolszczeń na Nintendo Switch dla a
 ## Jak używać na Nintendo Switch (dla graczy)
 
 1. Pobierz [najnowszą wersję NX Translate](https://github.com/TieruYT/NXTranslate/releases/latest). Od 0.8.3 wystarczy jeden plik NRO w `sdmc:/switch/`.
-2. Od **0.9.6** katalog zawiera **41 gier**, w tym [siedem spolszczeń Pokémon](./KATALOG.md#pokémon-na-nintendo-switch). Wersja 0.9.5 ma 38 gier. Starsze wydania pobierają `catalog.nxt` z 34 grami. Bravely Default II wymaga wersji 1.0.0 i języka English. The House in Fata Morgana ma nieustaloną wersję docelową. Od 0.9.3 możesz uruchomić próbę przez **A → X** przy wybranej grze.
+2. Od **0.9.6** katalog zawiera **43 gry**, w tym [siedem spolszczeń Pokémon](./KATALOG.md#pokémon-na-nintendo-switch). Wersja 0.9.5 ma 38 gier. Starsze wydania pobierają `catalog.nxt` z 34 grami. Bravely Default II wymaga wersji 1.0.0 i języka English. The House in Fata Morgana ma nieustaloną wersję docelową. Od 0.9.3 możesz uruchomić próbę przez **A → X** przy wybranej grze.
 3. Zamknij gry, uruchom **dowolną grę z przytrzymanym `R`**, otwórz **NX Translate** w hbmenu i naciśnij **`R`**.
 4. Na ekranie **Dashboardu**:
    - **`A` (`Spolszcz wszystkie`)** — pobiera i instaluje wszystkie zgodne spolszczenia dla Twoich gier.
