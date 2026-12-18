@@ -1,15 +1,14 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
+Opublikowano **98 spolszczeń** (łącznie **6.27 GiB**) — **84** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
-> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.11.0+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
-
-[Paczki na kartę SD (`sd-099`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) · [12 profili importera i odnośniki do autorów](https://github.com/TieruYT/NXTranslate-feed/blob/main/IMPORT.md)
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.18.0+ (lub 72 gier dla 0.11.0–0.17.0)** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
 ## Podsumowanie według autorów
 
 | Autor | Liczba gier | Gotowe (z wersją) | Do potwierdzenia wersji |
 | :--- | :---: | :---: | :---: |
+| **@masagrator** | 39 | 39 | 0 |
 | **kofii** | 10 | 5 | 5 |
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
@@ -18,7 +17,10 @@ Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzo
 | **Niux** | 3 | 2 | 1 |
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Senti** | 2 | 2 | 0 |
-| **CosmoFF (Em, Robin) • port Switch: MasaGratoR** | 1 | 0 | 1 |
+| **Oryginał: discord.gg/MWmpQMZJJq; port Switch: Grupa Baxa** | 2 | 2 | 0 |
+| **Autor częściowego tłumaczenia i portu: @masagrator; aktualizacja do 4.5: Medonix** | 1 | 1 | 0 |
+| **Autorzy portu: @masagrator, wnuczus** | 1 | 1 | 0 |
+| **CosmoFF (Em, Robin) • port Switch: @masagrator** | 1 | 0 | 1 |
 | **gahu7** | 1 | 1 | 0 |
 | **ghostek** | 1 | 1 | 0 |
 | **Halliss • port pogo** | 1 | 1 | 0 |
@@ -26,9 +28,61 @@ Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzo
 | **kofii12345** | 1 | 0 | 1 |
 | **Nosgothica • port Switch: Tieru** | 1 | 0 | 1 |
 | **oktopoganini** | 1 | 1 | 0 |
+| **Oryginał: ffgriever (tłumaczenie), Robin, Emooni, dweYn, Minako (korekta i testy), Berion (grafiki); port Switch: ffgriever, @masagrator; testy: @masagrator, Dav4dPL, DigitalMan** | 1 | 1 | 0 |
+| **Oryginał: grajpopolsku.pl/download/life-is-strange/; port Switch: @masagrator** | 1 | 1 | 0 |
+| **Oryginał: grajpopolsku.pl/forum/viewtopic.php?t=3075; narzędzia: MasterAlvaro** | 1 | 1 | 0 |
+| **Paczka: RYCHUK86; polski dubbing (konwersja z PC): Shiro#3649** | 1 | 1 | 0 |
+| **PC: GrzybDev, MinePrefix; port Switch: @masagrator** | 1 | 1 | 0 |
+| **PC: GrzybDev; autor portu: @masagrator** | 1 | 1 | 0 |
+| **PC: Ogród Balamb; port Switch: @masagrator** | 1 | 1 | 0 |
+| **PC: SynSpawacza; autor portu: @masagrator** | 1 | 1 | 0 |
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
 
 ## Lista opublikowanych spolszczeń
+
+### @masagrator (39)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Amnesia: Collection** | `01003CC00D0BE000` | `AmnesiaCollectionPL-0.7 • uwaga` | `1.2.0` | 7 | 0.4 MiB | `a4c50d4bd2f0….nxt` | [Link](https://drive.google.com/open?id=1Nja0LceErfFWXvjGZ2YY-xne6otvMxIW) |
+| **Aqua Moto Racing Utopia** | `0100D0D00516A000` | `AquaMotoPL-0.9 • uwaga` | `1.0.1` | 1 | 0.2 MiB | `9dee25c6a7ad….nxt` | [Link](https://drive.google.com/file/d/1Ne3N7Th8nMo76_jxhvQ3lakhk4SDkeeu/view?usp=sharing) |
+| **Bassmaster Fishing 2022: Super Deluxe Edition** | `0100B8501771A000` | `Bassmaster2022PL-1.02` | `1.0.2` | 1 | 2.2 MiB | `0219aba7e050….nxt` | [Link](https://drive.google.com/file/d/1F2_ZWuN6i3hEnw9CpyfX-uKAcA7DDR5G/view?usp=sharing) |
+| **BioShock Infinite: The Complete Edition** | `0100D560102C8000` | `BioShockInfinite-PL-1.0.2 • uwaga` | `1.0.2` | 390 | 5.3 MiB | `3a83cd7b30bc….nxt` | [Link](https://drive.google.com/file/d/1uEorUKADwRnMnTxBE9pHGizIpBSGsKNz/view?usp=sharing) |
+| **Epic Clicker Journey** | `0100CA200EE70000` | `EpicClickPL-1.2.0` | `1.2.0` | 1 | 10.6 MiB | `53c478a0b641….nxt` | [Link](https://drive.google.com/file/d/1UvirzjeIljfHauGgR115TG0RcvY7uV4t/view?usp=sharing) |
+| **Gas Guzzlers Extreme** | `0100366013DA8000` | `GasGuzzlersExtremePL-1.8.0.210919 • uwaga` | `1.8.0.210919` | 1 | 2.4 MiB | `2588dec3268b….nxt` | [Link](https://drive.google.com/file/d/1qfdtO2SXnRrhJoYQea36IZcZnmhntIJS/view?usp=sharing) |
+| **Little Nightmares II** | `010097100EDD6000` | `LittleNightmares2PL-1.2` | `1.2` | 1 | 0.0 MiB | `0a8b963ca5d1….nxt` | [Link](https://drive.google.com/file/d/107hs4hOmzWkwU1jEAWqlIhjuhjJ8lIOm/view?usp=sharing) |
+| **Monster Jam Steel Titans** | `010095C00F354000` | `MonsterJamPL-1.0 • uwaga` | `1.0.1` | 1 | 0.1 MiB | `880e6ea6221d….nxt` | [Link](https://drive.google.com/open?id=1354Gei-vfwbjYsmEAvfjTtpy-m5-HnOJ) |
+| **MX vs ATV All Out** | `0100218011E7E000` | `MXvsATVAllOutPL-1.0.2` | `1.0.2` | 1 | 0.2 MiB | `ff059fb74834….nxt` | [Link](https://drive.google.com/file/d/1cI2aXb_G4myyn74_Vlycp7p74DWvKRGM/view?usp=sharing) |
+| **Narcos: Rise of the Cartels** | `010072B00BDDE000` | `NarcosPL-1.0.4` | `1.0.4` | 1 | 0.3 MiB | `b866b1714a40….nxt` | [Link](https://drive.google.com/open?id=1i9MBRn8Sj9jSB7ryJgNWBbxJJUks04ks) |
+| **Octodad: Dadliest Catch** | `0100CAB006F54000` | `OctodadPL-1.1 • uwaga` | `1.0.4` | 1 | 0.3 MiB | `a83960f6c669….nxt` | [Link](https://drive.google.com/open?id=1tV6FuYnl2iGSAi9Mgcbf-1cc_zFMryGR) |
+| **Pandemic: The Board Game** | `0100ADA00AD2E000` | `PandemicPL-1.0.3 • uwaga` | `1.0.3` | 27 | 0.8 MiB | `9cfa14ea885c….nxt` | [Link](https://drive.google.com/file/d/1KGmszU8At8cvy-JAoSSFeaDaG9ToqXO7/view?usp=sharing) |
+| **Paradise Lost** | `010077A012A5C000` | `ParadiseLostPL-1.0.0 • uwaga` | `1.0.0` | 1 | 6.3 MiB | `25ac844cf936….nxt` | [Link](https://drive.google.com/file/d/1oZTIdP5YfYM0Or4VyVdV0LuCcUShDcvh/view?usp=sharing) |
+| **RAD** | `010024400C516000` | `RADPL-1.0.4` | `1.0.4` | 1 | 0.1 MiB | `0d7b0ec21b5e….nxt` | [Link](https://drive.google.com/open?id=1PUGETnOEu2I81Ro_BSyKucTjoxfF_KIt) |
+| **Redout 2** | `0100664016D5C000` | `Redout2PL-1.0.4` | `1.0.5` | 1 | 0.1 MiB | `e7ec5f30560b….nxt` | [Link](https://drive.google.com/file/d/1UvZFzH_XA5A1xK5ihdr3Nd1OEwU3QuJb/view?usp=sharing) |
+| **Ruiner** | `01006EC00F2CC000` | `Ruiner-PL-1.3` | `1.3` | 1 | 0.2 MiB | `a5647726b2a2….nxt` | [Link](https://drive.google.com/file/d/1qQF6ZLacBAEerS5W6AIALimVzYX17Fee/view) |
+| **Son of a Witch** | `01006AE00C6D6000` | `SonofaWitchPL-5.3.5 • uwaga` | `5.3.5` | 1 | 0.2 MiB | `1c40bbb3d30f….nxt` | [Link](https://drive.google.com/open?id=1gXA3Yfu1egdRSy6uQXSAF5mYaXeuq_cv) |
+| **Soulblight** | `0100928005094000` | `Soulblight-PL1.0` | `1.0.0` | 1 | 1.1 MiB | `e93851e040cb….nxt` | [Link](https://drive.google.com/open?id=1mt0_unfZXBzFBMPJQym8921zCdRNbB6I) |
+| **South Park: The Stick of Truth (EU)** | `010043600B6A6000` | `StickOfTruthPL-1.0-EU` | `1.01` | 1 | 1.3 MiB | `d230edf48ef8….nxt` | [Link](https://drive.google.com/open?id=1zW8bmHGTG7bgCu1lUdjMtS5jUemeZM7x) |
+| **South Park: The Stick of Truth (US)** | `010095300B6A4000` | `StickOfTruthPL-1.0-US` | `1.01` | 1 | 1.3 MiB | `08d149deac74….nxt` | [Link](https://drive.google.com/open?id=1F43R8FoRa60mujySOGM_msu1A6AQd-RD) |
+| **SpeedRunners** | `0100C8B00C4AE000` | `SpeedRunnersPL-1.0` | `1.0.0` | 1 | 5.0 MiB | `304fcc2a52c2….nxt` | [Link](https://drive.google.com/open?id=1tg-Hqe9aNPk28Lx8TlqkFEjmp-v2I6ML) |
+| **Stela** | `01002DE01043E000` | `StelaPL-3.0.0.18005` | `1.0.0` | 1 | 0.0 MiB | `b85dd133d3e7….nxt` | [Link](https://drive.google.com/file/d/1zMckT1UedGoCmlYOIkYX_L_DUSjZFmNB/view?usp=sharing) |
+| **Stranger Things 3: The Game** | `0100DD600DD48000` | `StrangerTPL-1.2.756 • uwaga` | `1.2.756` | 2 | 41.8 MiB | `37c2c9fe5c2c….nxt` | [Link](https://drive.google.com/file/d/1hCbDoB0GLA8BtyI-v2y2yWWPIDgPFP5-/view?usp=sharing) |
+| **The Escapists** | `01001B700BA7C000` | `TheEscapistsPL-1.0` | `1.0.2` | 1 | 1.5 MiB | `2397daee363c….nxt` | [Link](https://drive.google.com/file/d/1Hi-fumEKJcygPhcwMMuXdMdhmL7F0zaW/view) |
+| **The Flame in the Flood** | `0100C38004DCC000` | `TheFlameinTheFloodPL-1.0 • uwaga` | `1.0.2` | 1 | 0.4 MiB | `3452f7d7aa82….nxt` | [Link](https://drive.google.com/open?id=1AjQj6sAlXMHSTrZn8x9UJxw9fxL2uBES) |
+| **The Persistence** | `010050101127C000` | `ThePersistencePL-1.0.2` | `1.0.2` | 1 | 0.3 MiB | `795d575bdeb6….nxt` | [Link](https://drive.google.com/file/d/1oDxbh-V6YnV2a759xnmGJ9kVHYYarGCS/view?usp=sharing) |
+| **The Talos Principle** | `010092A00D43C000` | `Talos-Principle-1.0.1 • uwaga` | `1.0.2` | 1 | 83.8 MiB | `83c1805c3872….nxt` | [Link](https://drive.google.com/file/d/1JK2At-iRerWJMt0UO5K0s_kV-xQIDOOO/view?usp=sharing) |
+| **Transistor** | `0100BE500BEA2000` | `Transistor-PL1.0` | `1.0.2` | 24 | 0.5 MiB | `ba8e31af664f….nxt` | [Link](https://drive.google.com/open?id=1PkNSodfPkew--dJMqDT5Toi2EIl4j_d5) |
+| **Trine 2: Complete Story** | `010064E00A932000` | `Trine2PL-1.0.1 • uwaga` | `1.0.1` | 2 | 8.8 MiB | `0002093898b4….nxt` | [Link](https://drive.google.com/open?id=19bBwZlZHWB1XS-bGE5k5OUafbgUw4yzg) |
+| **TT Isle of Man 2: Ride on The Edge** | `010000400F582000` | `TTIsleOfMan2-PL-1.0.1` | `1.0.1` | 1 | 0.0 MiB | `3986413faad8….nxt` | [Link](https://drive.google.com/open?id=1eS58os0LLjp3vvsed077EVat0PAK-09k) |
+| **TT Isle of Man: Ride on The Edge** | `010099900CAB2000` | `TTIslePL-1.1.0 • uwaga` | `1.1.0` | 1 | 0.0 MiB | `f4fdf634d5fc….nxt` | [Link](https://drive.google.com/open?id=1xicIWAwgTJkNcoHgUPjjFz6apz7tNt-1) |
+| **UnEpic** | `01008F80049C6000` | `UnEpicPL-0.7 • uwaga` | `1.0.0` | 14 | 0.6 MiB | `12d85826c963….nxt` | [Link](https://drive.google.com/open?id=1mgG1TR_9vboscQUhzwXiM1z7oWQl-G7r) |
+| **V-Rally 4** | `010064400B138000` | `V-RallyPL-1.2.0` | `1.2.0` | 1 | 0.0 MiB | `40dfb998ecda….nxt` | [Link](https://drive.google.com/open?id=17VY0GaKr68KIhCjAQZiy0-Gt0eDwTIUN) |
+| **Warhammer 40,000: Boltgun** | `01005FD017E60000` | `Warhammer40kBoltgunPL-1.0.0.2` | `1.0.0.2` | 1 | 0.1 MiB | `1d555d06804a….nxt` | [Link](https://drive.google.com/file/d/1pnsyXAdTExI_2rlPVFhRZ1KbTR1z8XlL/view) |
+| **WRC 10 FIA World Rally Championship** | `01003E3014AFE000` | `WRC10PL-1.1.0` | `1.1.0` | 1 | 0.0 MiB | `ebda0fedeab6….nxt` | [Link](https://drive.google.com/file/d/1wTj3fa_iiQ4NXuatSt1GRXBp1eWARXjo/view?usp=sharing) |
+| **WRC 8 FIA World Rally Championship** | `010087800DCEA000` | `WRC8PL-1.4.0` | `1.4.0` | 1 | 0.0 MiB | `4686f440d3dc….nxt` | [Link](https://drive.google.com/open?id=13FvRdMGRCWAx9sxMM-K6krtoqRgO5YWQ) |
+| **WRC 9 FIA World Rally Championship** | `01001A0011798000` | `WRC9PL-1.2.0` | `1.2.0` | 1 | 0.0 MiB | `9dfa5ede5440….nxt` | [Link](https://drive.google.com/file/d/1uoq1aSdww7MD0K4Fph1rPwRZKpiuh0gX/view?usp=sharing) |
+| **WRC Generations** | `01006B4018ECA000` | `WRCGenerationsPL-1.2.1` | `1.2.1` | 1 | 0.0 MiB | `cbaa34fbc5e4….nxt` | [Link](https://drive.google.com/file/d/1LhQmXTaG5WT5ALJ_AojdNrOkctD0TRdP/view?usp=share_link) |
+| **Wreckfest** | `0100DC0012E48000` | `WreckfestPL-1.0.2` | `1.0.2` | 1 | 0.2 MiB | `63abae059d3a….nxt` | [Link](https://drive.google.com/file/d/17v9A-31rbUeKpNpHdpvtArdCu-TwFl4Y/view?usp=sharing) |
 
 ### kofii (10)
 
@@ -108,7 +162,26 @@ Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzo
 | **Pokémon Shield** | `01008DB008C2C000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `333a2201f818….nxt` | [Link](https://poketto.pl/pokemon-shield-spolszczenie/) |
 | **Pokémon Sword** | `0100ABF008968000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `ee5456a4fe68….nxt` | [Link](https://poketto.pl/pokemon-sword-spolszczenie/) |
 
-### CosmoFF (Em, Robin) • port Switch: MasaGratoR (1)
+### Oryginał: discord.gg/MWmpQMZJJq; port Switch: Grupa Baxa (2)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Life is Strange 2** | `0100FD101186C000` | `LifeIsStrange2PL_1.2.1-1.1.0` | `1.1.0` | 7 | 1.4 MiB | `a27855d49a5b….nxt` | [Link](https://discord.gg/MWmpQMZJJq) |
+| **Life is Strange: True Colors** | `0100500012AB4000` | `LiSTrueColorsPL-1.1` | `1.0.4` | 1 | 7.4 MiB | `30ff8cdd1c27….nxt` | [Link](https://discord.gg/MWmpQMZJJq) |
+
+### Autor częściowego tłumaczenia i portu: @masagrator; aktualizacja do 4.5: Medonix (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Spintires: MudRunner** | `01009D200952E000` | `SpintiresPL-4.5` | `4.5` | 1 | 327.0 MiB | `6a6e0659ec41….nxt` | [Link](https://drive.google.com/open?id=1-ZW_K4wo6P1o-mLAZ1P5n82GdxQGAYOy) |
+
+### Autorzy portu: @masagrator, wnuczus (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Realpolitiks** | `0100C9F00BC50000` | `RealpolitiksPL-1.0 • uwaga` | `1.0.0` | 1 | 6.0 MiB | `5722524077d0….nxt` | [Link](https://drive.google.com/open?id=1j5_-0iQKTJVIb6x4KT_yoUFH8KfqlKSP) |
+
+### CosmoFF (Em, Robin) • port Switch: @masagrator (1)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
@@ -155,6 +228,54 @@ Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzo
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Bravely Default II** | `01006DC010326000` | `1.1.0 • English` | `1.0.0` | 1 | 19.4 MiB | `0b2c76762b2d….nxt` | [Link](https://drive.google.com/drive/folders/1NMyvsLeR7tPUqs5yZ7yjpVcZeGdC56bO?usp=sharing) |
+
+### Oryginał: ffgriever (tłumaczenie), Robin, Emooni, dweYn, Minako (korekta i testy), Berion (grafiki); port Switch: ffgriever, @masagrator; testy: @masagrator, Dav4dPL, DigitalMan (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Final Fantasy XII: The Zodiac Age** | `0100EB100AB42000` | `FFXIIPL-1.1.0 • uwaga` | `1.1.0` | 2 | 87.6 MiB | `7ff84b6530ed….nxt` | [Link](https://drive.google.com/file/d/1vs80Wn2MfT5YIhDKbM1jostsErnK2F3W/view?usp=sharing) |
+
+### Oryginał: grajpopolsku.pl/download/life-is-strange/; port Switch: @masagrator (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Life is Strange Remastered** | `0100DC301186A000` | `LifeIsStrangeRemasteredPL-1.0.1 • uwaga` | `1.0.1` | 10 | 0.7 MiB | `d36358e9964c….nxt` | [Link](https://grajpopolsku.pl/download/life-is-strange/) |
+
+### Oryginał: grajpopolsku.pl/forum/viewtopic.php?t=3075; narzędzia: MasterAlvaro (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **This is The Police** | `0100066004D68000` | `ThisIsThePolicePL-0.9 • uwaga` | `1.0.1` | 1 | 7.2 MiB | `61712d163deb….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=3075) |
+
+### Paczka: RYCHUK86; polski dubbing (konwersja z PC): Shiro#3649 (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **The Elder Scrolls V: Skyrim** | `01000A10041EA000` | `SkyrimSwitchPL-1.1.177 • uwaga` | `1.1.177_3285177` | 3 | 0.5 MiB | `83707e5a3fc4….nxt` | [Link](https://drive.google.com/open?id=1hu4fvgTm6KiSgw4NRhcyoWtp1lZ7OBKI) |
+
+### PC: GrzybDev, MinePrefix; port Switch: @masagrator (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Man of Medan** | `0100711017B30000` | `ManOfMedanPL-1.0.1` | `1.0.1` | 1 | 1.2 MiB | `be470458ea7b….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=3783) |
+
+### PC: GrzybDev; autor portu: @masagrator (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Little Hope** | `010084F017B32000` | `LittleHopePL-1.0.0` | `1.0.0` | 3 | 110.0 MiB | `6c43c149343f….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=3805) |
+
+### PC: Ogród Balamb; port Switch: @masagrator (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Final Fantasy VIII Remastered** | `01008B900DC0A000` | `FFVIII-PL_1.0.1_5` | `1.0.1_5` | 82 | 482.8 MiB | `a32b053e88e3….nxt` | [Link](http://balamb.pl/nasze-projekty/final-fantasy-viii-pl/857-spolszczenie-do-final-fantasy-viii-remastered-gotowe) |
+
+### PC: SynSpawacza; autor portu: @masagrator (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **NieR: Automata (Asia)** | `0100B8E016F76000` | `NieRAutomataPL-1.0.2 • uwaga` | `1.0.2` | 176 | 239.2 MiB | `80e35a02e7aa….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=3568) |
 
 ### pogo • uwagi i sugestie korekt Chaosik (1)
 
