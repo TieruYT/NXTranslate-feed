@@ -39,7 +39,8 @@ Every entry displays full author credits, release version, and a direct link to 
 ## Outside the Wi-Fi catalog
 
 - [11 SD downloads](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099). Four support installation in NX Translate 0.9.9. Seven require manual installation. [Game versions, instructions and credits (Polish)](./SD.md).
-- [ZIP importer and sources (Polish)](./IMPORT.md). Download the original ZIPs directly from the authors. The importer supports 12 profiles. The guide also links to masagrator’s projects.
+- [ZIP importer and sources (Polish)](./IMPORT.md). Download the original ZIPs directly from the authors (**14** local packages, including *Stardew Valley*, *Zelda TOTK*, *Fire Emblem: Three Houses*, *Unicorn Overlord*). Also links to @masagrator’s projects.
+- [Full list of all supported games (91)](https://github.com/TieruYT/NXTranslate/blob/main/GRY.md) — Wi-Fi catalog, built-in offline IPS, SD packs and local unlockers in one place.
 - **Zelda** — the SD release ZIP is for game version 1.4.2 only. For 1.4.3 use the importer. Do not mix the files.
 
 ---

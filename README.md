@@ -51,7 +51,8 @@ Chcemy, aby każdy autor miał pełną widoczność swojej pracy (autorstwo + be
 ## Poza katalogiem Wi-Fi
 
 - [11 paczek na kartę SD](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) — cztery obsługuje NX Translate 0.9.9, siedem wymaga instalacji ręcznej. [Wersje, instrukcje i autorzy](./SD.md).
-- [Importer ZIP i źródła](./IMPORT.md) — dwanaście profili, w tym Zelda 1.4.3. Archiwa pobierasz samodzielnie od autorów. Tutaj znajdziesz także odnośniki do projektów masagratora.
+- [Importer ZIP i źródła](./IMPORT.md) — **14** paczek lokalnych (m.in. *Stardew Valley*, *Zelda TOTK*, *Fire Emblem: Three Houses*, *Unicorn Overlord*). Archiwa pobierasz samodzielnie od autorów. Tutaj znajdziesz także odnośniki do projektów @masagrator.
+- [Pełna lista wszystkich obsługiwanych gier (91)](https://github.com/TieruYT/NXTranslate/blob/main/GRY.md) — katalog Wi-Fi, wbudowane IPS offline, paczki SD i profile lokalne w jednym miejscu.
 - **Zelda** — ZIP w wydaniu SD jest tylko do gry 1.4.2. Dla 1.4.3 użyj importera. Nie łącz wersji.
 
 ---

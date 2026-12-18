@@ -41,7 +41,7 @@ Poniższe projekty mają własne wymagania i nie działają w tym importerze.
 - [Portal 2](https://grajpopolsku.pl/forum/viewtopic.php?t=4344) — osobny proces dla PC.
 - [South Park: The Stick of Truth](https://grajpopolsku.pl/forum/viewtopic.php?t=4619) — opis lokalnej metody dla wersji europejskiej.
 
-## Projekty masagratora
+## Projekty @masagrator
 
 W [PLSwitchPatches](https://github.com/masagrator/PLSwitchPatches) znajduje się 9 plików IPS dla 8 gier. Dla Hotline Miami Collection są dwa pliki. To oddzielne projekty autora. Nie testowaliśmy tych łatek na Switchu. Przed zastosowaniem sprawdź wersję i identyfikator kompilacji.
 
