@@ -2,6 +2,8 @@
 
 Pobierz oryginalne wydanie **na Switcha** od autora. [Importer na PC](https://raw.githubusercontent.com/TieruYT/NXTranslate-feed/main/import_sd.py) działa lokalnie i wymaga Pythona 3.11 lub nowszego. Nie wysyła plików do sieci. Wybiera pliki dla konsoli i przygotowuje folder na kartę SD. Każdy profil rozpoznaje konkretny ZIP po sumie SHA-256. Po zmianie paczki przez autora narzędzie odmówi importu do czasu sprawdzenia nowego wydania.
 
+> **Aktualizacja (NX Translate 0.15.0+):** **Metroid Prime Remastered** (`1.0.0`), **Well Dweller** (`1.0.2`) oraz **Final Fantasy Tactics: The Ivalice Chronicles** (`1.2.0`) są już dostępne bezpośrednio w katalogu Wi-Fi (`47` gier). Pobierzesz je przyciskiem **R** w aplikacji bez ręcznego importu na PC.
+
 | Gra i źródło ZIP | Autor | Wymagana gra | Wskazówki |
 |---|---|---|---|
 | [Bayonetta](https://vetspolszczenia.pl/projekt.html?id=bayonetta) | Vetix | 1.1.0 | English |
@@ -10,7 +12,7 @@ Pobierz oryginalne wydanie **na Switcha** od autora. [Importer na PC](https://ra
 | [Fire Emblem Engage](https://vetspolszczenia.pl/projekt.html?id=fire-emblem-engage) | Vetix i Undertaker | 2.0.0 | Tłumaczenie 1.0 |
 | [Final Fantasy I–V Pixel Remaster](https://vetspolszczenia.pl/projekt.html?id=final-fantasy-ii) | Vetix | 1.2.0 | Osobny ZIP do każdej części. Wybierz Polski w grze. |
 | [Final Fantasy VI Pixel Remaster](https://vetspolszczenia.pl/projekt.html?id=final-fantasy-ii) | Vetix | 1.2.1 | Wybierz Polski w grze. |
-| [Metroid Prime Remastered](https://gamebanana.com/mods/758656) | SianokosyNadBugiem | 1.0.0 | English |
+| [Metroid Prime Remastered](https://gamebanana.com/mods/758656) | SianokosyNadBugiem | 1.0.0 | **W katalogu Wi-Fi (0.15.0+)** • English |
 | [The Legend of Zelda: Tears of the Kingdom](https://drive.google.com/drive/folders/1_RWpHVPf3gY0ZrVGkHQ36RmjSwAJgPzT?usp=sharing) | pogo | 1.4.3 | Wybierz ZIP 1.4.3-v3.2. Zawiera loader ExeFS. |
 
 ## Jak używać
@@ -22,6 +24,10 @@ Pobierz oryginalne wydanie **na Switcha** od autora. [Importer na PC](https://ra
 5. **Wyjątek dla Zeldy**. Uruchom NX Translate z innej gry i wybierz **A** bezpośrednio na okładce Zeldy. Przed włączeniem loadera sprawdź wersję i źródło. Ponowne **A** cofa instalację. Program pozostawia ręczne mody bez zmian.
 
 Sprawdziliśmy instalację i cofanie dla wszystkich 12 profili na symulowanej karcie SD. Test nie obejmował uruchomienia gier. Zachowaj instrukcje autorów i korzystaj z oryginalnych źródeł, w tym [strony VetSpolszczenia](https://vetspolszczenia.pl/regulamin).
+
+## Paczki specjalne (`desktop/special.py`, 0.16.0+)
+
+Od wersji **0.16.0** lokalny skrypt `desktop/special.py` w repozytorium `NXTranslate` obsługuje **13 paczek** (w tym `nro_patches`, wiele Title ID / DLC oraz obie wersje Zeldy TOTK): **Saints Row III**, **L.A. Noire**, **Zelda: Tears of the Kingdom (`1.4.2` i `1.4.3`)**, **Fire Emblem: Three Houses**, **Unicorn Overlord**, **Tales of Eternia Remastered**, **Tales of Graces f Remastered**, **Trails in the Sky 2nd Chapter**, **Mario + Rabbids Kingdom Battle**, **Mario + Rabbids Sparks of Hope**, **Super Mario 3D All-Stars** oraz **Chrono Cross: The Radical Dreamers Edition**.
 
 ## Inne źródła
 
