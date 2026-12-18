@@ -25,9 +25,9 @@ Pobierz oryginalne wydanie **na Switcha** od autora. [Importer na PC](https://ra
 
 Sprawdziliśmy instalację i cofanie dla wszystkich 12 profili na symulowanej karcie SD. Test nie obejmował uruchomienia gier. Zachowaj instrukcje autorów i korzystaj z oryginalnych źródeł, w tym [strony VetSpolszczenia](https://vetspolszczenia.pl/regulamin).
 
-## Paczki specjalne (`desktop/special.py`, 0.16.0+)
+## Paczki specjalne (`desktop/special.py`, 0.16.1+)
 
-Od wersji **0.16.0** lokalny skrypt `desktop/special.py` w repozytorium `NXTranslate` obsługuje **13 paczek** (w tym `nro_patches`, wiele Title ID / DLC oraz obie wersje Zeldy TOTK): **Saints Row III**, **L.A. Noire**, **Zelda: Tears of the Kingdom (`1.4.2` i `1.4.3`)**, **Fire Emblem: Three Houses**, **Unicorn Overlord**, **Tales of Eternia Remastered**, **Tales of Graces f Remastered**, **Trails in the Sky 2nd Chapter**, **Mario + Rabbids Kingdom Battle**, **Mario + Rabbids Sparks of Hope**, **Super Mario 3D All-Stars** oraz **Chrono Cross: The Radical Dreamers Edition**.
+Od wersji **0.16.1** lokalny skrypt `desktop/special.py` w repozytorium `NXTranslate` obsługuje **14 paczek** (w tym `nro_patches`, wiele Title ID / DLC, `.xnb` i obie wersje Zeldy TOTK): **Stardew Valley (`1.6.15.13`, DNKSH Team / MartinJHN — [Nexus Mods 17173](https://www.nexusmods.com/stardewvalley/mods/17173), przetestowano na Switchu)**, **Saints Row III**, **L.A. Noire**, **Zelda: Tears of the Kingdom (`1.4.2` i `1.4.3`)**, **Fire Emblem: Three Houses**, **Unicorn Overlord**, **Tales of Eternia Remastered**, **Tales of Graces f Remastered**, **Trails in the Sky 2nd Chapter**, **Mario + Rabbids Kingdom Battle**, **Mario + Rabbids Sparks of Hope**, **Super Mario 3D All-Stars** oraz **Chrono Cross: The Radical Dreamers Edition**.
 
 ## Inne źródła
 
