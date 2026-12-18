@@ -1,64 +1,10 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **44 spolszczenia** (łącznie **4.47 GiB**) — **30** z podaną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
+Opublikowano **47 spolszczeń** (łącznie **4.86 GiB**) — **33** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.11.0+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
-[11 paczek na kartę SD](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) · [12 profili importera i odnośniki do autorów](https://github.com/TieruYT/NXTranslate-feed/blob/main/IMPORT.md)
-
-## Nowość w 0.11.0
-
-**Legacy of Kain: Soul Reaver 1&2 Remastered** dołącza do katalogu jako 44. gra. Tłumaczenie PC przygotowała [Grupa Polonizacyjna Nosgothica](https://github.com/Grupa-Polonizacyjna-Nosgothica/sr-remaster-pl) ([wesprzyj autorów](https://ko-fi.com/veritaware)), a port na Switcha przygotował **Tieru**. Paczka zawiera licencję MIT, polskie menu, napisy, czcionki i grafiki. Dubbing pozostaje angielski.
-
-Ustaw język konsoli i napisy w grze na **English**. W bibliotece wybierz okładkę i naciśnij **A → X** po przeczytaniu ostrzeżenia. Numer testowanej wersji gry jest nieznany, więc „Spolszcz wszystkie” pomija tę paczkę. Jeśli masz już ręczną instalację, aplikacja jej nie nadpisze. W zgłoszeniu błędu podaj numer wersji z menu HOME (przycisk **+**).
-
-## Nowe gry przez Wi-Fi
-
-Otwórz NX Translate 0.9.6 lub nowszy i naciśnij **R**. Wybierz **Y**, a następnie ponownie **Y**, żeby wyświetlić cały katalog.
-
-- **[Mario & Luigi: Brothership](https://grajpopolsku.pl/forum/viewtopic.php?t=4834)** — ghostek, wydanie v2. Wymaga gry **1.0.0** i języka English (USA).
-- **[Crisis Core: Final Fantasy VII Reunion](https://grajpopolsku.pl/download/crisis-core-final-fantasy-vii-reunion/)** — CosmoFF (Em, Robin), port na Switcha MasaGratoR, wydanie v1.01. Wersja docelowa gry pozostaje nieznana. Użyj indywidualnej próby **A → X** po sprawdzeniu ostrzeżenia.
-
-Obie paczki przeszły test pobrania, instalacji, kontroli plików i cofania na symulowanej karcie SD w klientach 0.9.6–0.9.9. Nie sprawdziliśmy ich działania w grze na konsoli.
-
-## Pokémon na Nintendo Switch
-
-W NX Translate **0.9.6** naciśnij **R**, aby pobrać katalog 43 gier. Wersja 0.9.5 zachowuje dostęp do 38 gier, a poprzednie wersje do 34.
-
-- [Pokémon Legends: Arceus](https://poketto.pl/pokemon-legends-arceus-spolszczenie/) wymaga gry **1.1.1**. Wydanie **a7** zawiera 292 pliki.
-- [Pokémon Scarlet](https://poketto.pl/pokemon-scarlet-spolszczenie/) i [Pokémon Violet](https://poketto.pl/pokemon-violet-spolszczenie/) wymagają gry **4.0.0**. Dla każdej gry wybraliśmy standardowe wydanie **a0** z tekstami obu DLC. Wariant Paradox pozostaje dostępny u autorów.
-
-Dziękujemy zespołowi tych trzech spolszczeń. **DekodującySzyfr23** przygotował przekład, **Voxar** korektę, **tomx86** grafiki, a **Antrix** złożył paczki. Źródłem jest [Poketto.pl](https://poketto.pl/).
-
-### Instalacja i cofanie IPS poza katalogiem Wi-Fi
-
-Od **0.9.7** **Super Mario Bros. Wonder** może korzystać z polskich tekstów wbudowanych w grę. Obie łatki IPS32 przygotował [masagrator na Graj Po Polsku](https://grajpopolsku.pl/forum/viewtopic.php?t=4656#p46660). Są wbudowane w NRO i działają offline.
-
-1. Zamknij grę. W bibliotece NX Translate wybierz okładkę Wonder i naciśnij **A**.
-2. Sprawdź wersję i potwierdź przyciskiem **A** lub anuluj przez **B**. Do gry **1.1.0** program wybierze łatkę **1.1.0**, a do **1.2.0 i 1.2.1** łatkę **1.2.0**. Inne wersje, w tym 1.0.0, są zablokowane.
-3. Uruchom grę ponownie. Aby wyłączyć łatkę, zamknij grę i na tej samej okładce wybierz **A → Cofnij IPS → A**. Po zmianie wersji gry najpierw cofnij starą łatkę, jeśli aplikacja o to poprosi.
-
-NX Translate przenosi własny folder między `atmosphere/exefs_patches/NXTranslate-WonderPL` i `switch/NXTranslate/ips/Wonder-<wersja łatki>`. Ręczne instalacje są tylko do odczytu. Zmodyfikowany folder blokuje cofanie. IPS działa osobno od „Spolszcz wszystkie”.
-
-### Łatki na PC poza katalogiem Wi-Fi
-
-[FireRed](https://poketto.pl/pokemon-firered-spolszczenie-0-4/) oraz [LeafGreen](https://poketto.pl/pokemon-leafgreen-spolszczenie/) w wydaniu 0.4 są łatkami XDelta. Przekład przygotowali Dark Archon i Voxar, port Antrix, grafiki tomx86. [Instrukcja dla PC](https://github.com/TieruYT/NXTranslate/blob/main/docs/pokemon-delta.md) opisuje tworzenie prywatnej paczki z własnych danych gry.
-
-### Wcześniejsze wydania Pokémon
-
-- [Sword](https://poketto.pl/pokemon-sword-spolszczenie/) i [Shield](https://poketto.pl/pokemon-shield-spolszczenie/) w wydaniu **b2** są przeznaczone do gry **1.3.2**. Według instrukcji działają także z DLC.
-- [Let’s Go, Pikachu!](https://poketto.pl/pokemon-lets-go-pikachu-spolszczenie/) i [Let’s Go, Eevee!](https://poketto.pl/pokemon-lets-go-eevee-spolszczenie/) w wydaniu **c05** wymagają wersji gry **1.0.2**.
-
-Za tłumaczenie odpowiada **DekodującySzyfr23**, za grafiki **tomx86**, a za złożenie paczek **Antrix**. Korektę przygotowali **Senti** (Sword i Shield) oraz **Sajter** (obie gry Let’s Go). Dziękujemy zespołowi i [Poketto.pl](https://poketto.pl/) za udostępnienie informacji o projektach.
-
-To wersje testowe. Sprawdziliśmy instalację i cofanie na symulowanej karcie SD. Jeśli widzisz **Wgrano ręcznie**, pliki już pasują do paczki. NX Translate pozostawi je na miejscu.
-
-## Dodano 17 grudnia 2026
-
-- [Bravely Default II](https://bazarowespolszczenia.pl/gra/bravely_default_ii) od **oktopoganini**, spolszczenie 1.1.0 dla gry 1.0.0. Wybierz English. Wersja z aktualizacjami wymaga potwierdzenia.
-- [The House in Fata Morgana](https://bazarowespolszczenia.pl/gra/the_house_in_fata_morgana) od **kofii12345**, wydanie angielskie Dreams of the Revenants Edition. Brak podanej wersji gry. W NX Translate 0.9.3 lub nowszym wybierz okładkę i naciśnij **A**, potem **X** na ekranie próby.
-
-W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły test instalacji i cofania na symulowanej karcie SD. Działanie w grze na konsoli pozostaje do sprawdzenia.
+[Paczki na kartę SD (`sd-099`)](https://github.com/TieruYT/NXTranslate-feed/releases/tag/sd-099) · [12 profili importera i odnośniki do autorów](https://github.com/TieruYT/NXTranslate-feed/blob/main/IMPORT.md)
 
 ## Podsumowanie według autorów
 
@@ -67,26 +13,22 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **kofii** | 10 | 5 | 5 |
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
+| **SianokosyNadBugiem** | 4 | 1 | 3 |
 | **DekodującySzyfr23, tomx86, Antrix, Voxar** | 3 | 3 | 0 |
-| **SianokosyNadBugiem** | 3 | 0 | 3 |
+| **Niux** | 3 | 2 | 1 |
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Senti** | 2 | 2 | 0 |
-| **Niux** | 2 | 1 | 1 |
 | **CosmoFF (Em, Robin) • port Switch: MasaGratoR** | 1 | 0 | 1 |
+| **gahu7** | 1 | 1 | 0 |
 | **ghostek** | 1 | 1 | 0 |
 | **Halliss • port pogo** | 1 | 1 | 0 |
 | **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
 | **kofii12345** | 1 | 0 | 1 |
+| **Nosgothica • port Switch: Tieru** | 1 | 0 | 1 |
 | **oktopoganini** | 1 | 1 | 0 |
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
 
 ## Lista opublikowanych spolszczeń
-
-### Nosgothica • port Switch: Tieru (1)
-
-| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
-|---|---|---|---|---:|---:|---|---|
-| **Legacy of Kain: Soul Reaver 1&2 Remastered** | `010079901C898000` | Test 1 | ⚠️ brak wersji | 1724 | 22.8 MiB | `43a87a1d0c47` | [Nosgothica](https://github.com/Grupa-Polonizacyjna-Nosgothica/sr-remaster-pl) |
 
 ### kofii (10)
 
@@ -127,6 +69,15 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **The Legend of Zelda: Link's Awakening** | `01006BB00C6F0000` | `v1.0.2` | `1.0.1` | 25 | 6.4 MiB | `45a2b6b0cd2d….nxt` | [Link](https://drive.google.com/drive/folders/1eiI31BK-GsnE3leBD3oNGM6SFaiYkxIo?usp=sharing) |
 | **The Legend of Zelda: Skyward Sword HD** | `01002DA013484000` | `v1.2` | `1.0.1` | 36 | 97.4 MiB | `f6337634c92b….nxt` | [Link](https://drive.google.com/file/d/1dcXeWj0TYDhQbJq0HaiT-puebs0WCPvU/view?usp=sharing) |
 
+### SianokosyNadBugiem (4)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Metroid Prime Remastered** | `010012101468C000` | `v1.0` | `1.0.0` | 3 | 151.9 MiB | `8590b575b8d1….nxt` | [Link](https://gamebanana.com/mods/758656) |
+| **Pikmin 3 Deluxe** | `0100F4C009322000` | `ZIP 0dba23b0` | ⚠️ brak wersji | 4 | 8.0 MiB | `aeac5660ca51….nxt` | [Link](https://gamebanana.com/mods/756878) |
+| **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
+| **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
+
 ### DekodującySzyfr23, tomx86, Antrix, Voxar (3)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
@@ -135,13 +86,13 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **Pokémon Scarlet** | `0100A3D008C5C000` | `a0` | `4.0.0` | 980 | 175.5 MiB | `f447ceb19ab3….nxt` | [Link](https://poketto.pl/pokemon-scarlet-spolszczenie/) |
 | **Pokémon Violet** | `01008F6008C5E000` | `a0` | `4.0.0` | 980 | 175.5 MiB | `8f20200721ad….nxt` | [Link](https://poketto.pl/pokemon-violet-spolszczenie/) |
 
-### SianokosyNadBugiem (3)
+### Niux (3)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
-| **Pikmin 3 Deluxe** | `0100F4C009322000` | `ZIP 0dba23b0` | ⚠️ brak wersji | 4 | 8.0 MiB | `aeac5660ca51….nxt` | [Link](https://gamebanana.com/mods/756878) |
-| **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
-| **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
+| **Astral Chain** | `01007300020FA000` | `ZIP 111ad94d` | `1.0.1` | 12 | 168.1 MiB | `21111c68a1f4….nxt` | [Link](https://mega.nz/file/gktCjAaZ#-5pI-osrY2CDFbABiBbiFLPYYB5_5ZVknoIct37b240) |
+| **Dragon Quest XI S** | `01006C300E9F0000` | `v0.84` | ⚠️ brak wersji | 1 | 51.2 MiB | `3f1dfa4188cd….nxt` | [Link](https://mega.nz/folder/Z9V1ALCZ#RXTdAhRtk7JiM95bTPCr2A) |
+| **Well Dweller** | `0100217023F6C000` | `v0.70` | `1.0.2` | 2 | 235.8 MiB | `6fb941cb2452….nxt` | [Link](https://bazarowespolszczenia.pl/gra/well_dweller) |
 
 ### DekodującySzyfr23, tomx86, Antrix, Sajter (2)
 
@@ -157,18 +108,17 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | **Pokémon Shield** | `01008DB008C2C000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `333a2201f818….nxt` | [Link](https://poketto.pl/pokemon-shield-spolszczenie/) |
 | **Pokémon Sword** | `0100ABF008968000` | `b2` | `1.3.2` | 1137 | 102.6 MiB | `ee5456a4fe68….nxt` | [Link](https://poketto.pl/pokemon-sword-spolszczenie/) |
 
-### Niux (2)
-
-| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
-| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
-| **Astral Chain** | `01007300020FA000` | `ZIP 111ad94d` | `1.0.1` | 12 | 168.1 MiB | `21111c68a1f4….nxt` | [Link](https://mega.nz/file/gktCjAaZ#-5pI-osrY2CDFbABiBbiFLPYYB5_5ZVknoIct37b240) |
-| **Dragon Quest XI S** | `01006C300E9F0000` | `v0.84` | ⚠️ brak wersji | 1 | 51.2 MiB | `3f1dfa4188cd….nxt` | [Link](https://mega.nz/folder/Z9V1ALCZ#RXTdAhRtk7JiM95bTPCr2A) |
-
 ### CosmoFF (Em, Robin) • port Switch: MasaGratoR (1)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Crisis Core: Final Fantasy VII Reunion** | `01004BC0166CC000` | `v1.01` | ⚠️ brak wersji | 1 | 148.4 MiB | `bfe779134855….nxt` | [Link](https://grajpopolsku.pl/download/crisis-core-final-fantasy-vii-reunion/) |
+
+### gahu7 (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Final Fantasy Tactics: The Ivalice Chronicles** | `010038B015560000` | `v1.02` | `1.2.0` | 967 | 5.4 MiB | `60eb9c06a5ae….nxt` | [Link](https://grajpopolsku.pl/forum/viewtopic.php?t=4503) |
 
 ### ghostek (1)
 
@@ -194,6 +144,12 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **The House in Fata Morgana: Dreams of the Revenants Edition** | `010016101100A000` | `v1 • teksty` | ⚠️ brak wersji | 3 | 37.8 MiB | `ca781bce7d0c….nxt` | [Link](https://www.mediafire.com/folder/30zrvo0pxv0pl/House+in+Fata+Morgana) |
 
+### Nosgothica • port Switch: Tieru (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Legacy of Kain: Soul Reaver 1&2 Remastered** | `010079901C898000` | `Test 1` | ⚠️ brak wersji | 1724 | 22.8 MiB | `43a87a1d0c47….nxt` | [Link](https://github.com/Grupa-Polonizacyjna-Nosgothica/sr-remaster-pl) |
+
 ### oktopoganini (1)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
@@ -210,9 +166,3 @@ W bibliotece naciśnij **R**, aby pobrać nowy katalog. Obie paczki przeszły te
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
 - Katalog `catalog-v4.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
-
-### Podziękowania i źródła
-
-Dziękujemy autorom i testerom z [Bazarowych Spolszczeń](https://bazarowespolszczenia.pl/) oraz [serwera Discord](https://discord.com/invite/MtkRVHJ6g3).
-
-Dziękujemy też twórcom polskich wersji Pokémon. Opisy i źródła paczek znajdziesz na [Poketto.pl](https://poketto.pl/).
