@@ -1,6 +1,6 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
+Opublikowano **102 spolszczenia** (łącznie **6.29 GiB**) — **88** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.18.0+ (lub 72 gier dla 0.11.0–0.17.0)** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
@@ -13,6 +13,7 @@ Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzo
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
 | **SianokosyNadBugiem** | 4 | 1 | 3 |
+| **Tieru** | 4 | 4 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Voxar** | 3 | 3 | 0 |
 | **Niux** | 3 | 2 | 1 |
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
@@ -37,7 +38,6 @@ Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzo
 | **PC: Ogród Balamb; port Switch: @masagrator** | 1 | 1 | 0 |
 | **PC: SynSpawacza; autor portu: @masagrator** | 1 | 1 | 0 |
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
-| **Tieru** | 1 | 1 | 0 |
 
 ## Lista opublikowanych spolszczeń
 
@@ -132,6 +132,15 @@ Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzo
 | **Pikmin 3 Deluxe** | `0100F4C009322000` | `ZIP 0dba23b0` | ⚠️ brak wersji | 4 | 8.0 MiB | `aeac5660ca51….nxt` | [Link](https://gamebanana.com/mods/756878) |
 | **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
 | **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
+
+### Tieru (4)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **1-2-Switch** | `01000320000CC000` | `v0.2` | `1.1.0` | 8 | 0.2 MiB | `b789e313b58b….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Everybody 1-2-Switch!** | `01006F900BF8E000` | `v0.1` | `1.0.1` | 1 | 1.9 MiB | `79cb85d1cc45….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Mario Kart 8 Deluxe** | `0100152000022000` | `v0.2` | `1.0.0` | 4 | 13.5 MiB | `0abe7bb2675c….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Nintendo Switch Sports** | `0100D2F00D5C0000` | `v0.1` | `1.5.0` | 2 | 0.5 MiB | `c99e77987429….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
 
 ### DekodującySzyfr23, tomx86, Antrix, Voxar (3)
 
@@ -283,12 +292,6 @@ Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzo
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Trails in the Sky 1st Chapter** | `01002C9022770000` | `v3-Switch-test3` | ⚠️ brak wersji | 181 | 47.0 MiB | `544e9ed2b49d….nxt` | [Link](https://drive.google.com/drive/folders/1lBrou2BARUG1EyONFX9EeP4494Q10bPt?usp=sharing) |
-
-### Tieru (1)
-
-| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
-| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
-| **Nintendo Switch Sports** | `0100D2F00D5C0000` | `v0.1` | `1.5.0` | 2 | 0.5 MiB | `c99e77987429….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
 
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
