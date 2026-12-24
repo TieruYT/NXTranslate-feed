@@ -1,6 +1,6 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **98 spolszczeń** (łącznie **6.27 GiB**) — **84** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
+Opublikowano **99 spolszczeń** (łącznie **6.27 GiB**) — **85** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
 > **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.18.0+ (lub 72 gier dla 0.11.0–0.17.0)** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
@@ -37,6 +37,7 @@ Opublikowano **98 spolszczeń** (łącznie **6.27 GiB**) — **84** z potwierdzo
 | **PC: Ogród Balamb; port Switch: @masagrator** | 1 | 1 | 0 |
 | **PC: SynSpawacza; autor portu: @masagrator** | 1 | 1 | 0 |
 | **pogo • uwagi i sugestie korekt Chaosik** | 1 | 0 | 1 |
+| **Tieru** | 1 | 1 | 0 |
 
 ## Lista opublikowanych spolszczeń
 
@@ -283,7 +284,13 @@ Opublikowano **98 spolszczeń** (łącznie **6.27 GiB**) — **84** z potwierdzo
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Trails in the Sky 1st Chapter** | `01002C9022770000` | `v3-Switch-test3` | ⚠️ brak wersji | 181 | 47.0 MiB | `544e9ed2b49d….nxt` | [Link](https://drive.google.com/drive/folders/1lBrou2BARUG1EyONFX9EeP4494Q10bPt?usp=sharing) |
 
+### Tieru (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Nintendo Switch Sports** | `0100D2F00D5C0000` | `v0.1` | `1.5.0` | 2 | 0.5 MiB | `c99e77987429….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
-- Katalog `catalog-v4.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
+- Katalog `catalog-v5.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
 - Adres bazowy do `online.txt`: `https://github.com/TieruYT/NXTranslate-feed/releases/download/feed`
