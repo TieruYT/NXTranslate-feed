@@ -48,7 +48,7 @@ W [PLSwitchPatches](https://github.com/masagrator/PLSwitchPatches) znajduje się
 | Gra | Wersja w repozytorium |
 |---|---|
 | Civilization VI | 1.2.2 |
-| Divinity II | 1.0.5 |
+| Divinity II | 1.0.5 (od 1.0.6 polski jest w menu gry) |
 | Hotline Miami | 1.0.3 |
 | Mages of Mystralia | 1.0.1 |
 | Serial Cleaner | 1.0.1 |
