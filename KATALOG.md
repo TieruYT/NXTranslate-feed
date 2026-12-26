@@ -1,8 +1,8 @@
 # NX Translate — Katalog Spolszczeń PL (`feed`)
 
-Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
+Opublikowano **106 spolszczeń** (łącznie **6.36 GiB**) — **92** z potwierdzoną wersją gry (gotowe do *Spolszcz wszystkie*) oraz **14** wymagających potwierdzenia wersji gry.
 
-> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.18.0+ (lub 72 gier dla 0.11.0–0.17.0)** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
+> **Dla autorów spolszczeń:** Jeśli widzisz tu swoją paczkę w starszej wersji albo z brakującym numerem wersji gry (`⚠️ brak wersji`), zgłoś aktualizację w **[Formularzu zgłoszeń (Issues)](https://github.com/TieruYT/NXTranslate-feed/issues/new/choose)** — po aktualizacji gracze w **NX Translate 0.18.0+** dostaną ją automatycznie pod przyciskiem *Aktualizuj wszystkie*.
 
 ## Podsumowanie według autorów
 
@@ -12,8 +12,8 @@ Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierd
 | **kofii** | 10 | 5 | 5 |
 | **Gracek** | 7 | 6 | 1 |
 | **pogo** | 7 | 7 | 0 |
+| **Tieru** | 6 | 6 | 0 |
 | **SianokosyNadBugiem** | 5 | 2 | 3 |
-| **Tieru** | 4 | 4 | 0 |
 | **DekodującySzyfr23, tomx86, Antrix, Voxar** | 3 | 3 | 0 |
 | **Niux** | 3 | 2 | 1 |
 | **DekodującySzyfr23, tomx86, Antrix, Sajter** | 2 | 2 | 0 |
@@ -27,6 +27,7 @@ Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierd
 | **Halliss • port pogo** | 1 | 1 | 0 |
 | **Kaxus / pogo • grafiki tomx86** | 1 | 1 | 0 |
 | **kofii12345** | 1 | 0 | 1 |
+| **Liv (Rogue Translators) • port Switch: Tieru** | 1 | 1 | 0 |
 | **Nosgothica • port Switch: Tieru** | 1 | 0 | 1 |
 | **oktopoganini** | 1 | 1 | 0 |
 | **Oryginał: ffgriever (tłumaczenie), Robin, Emooni, dweYn, Minako (korekta i testy), Berion (grafiki); port Switch: ffgriever, @masagrator; testy: @masagrator, Dav4dPL, DigitalMan** | 1 | 1 | 0 |
@@ -124,6 +125,17 @@ Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierd
 | **The Legend of Zelda: Link's Awakening** | `01006BB00C6F0000` | `v1.0.2` | `1.0.1` | 25 | 6.4 MiB | `45a2b6b0cd2d….nxt` | [Link](https://drive.google.com/drive/folders/1eiI31BK-GsnE3leBD3oNGM6SFaiYkxIo?usp=sharing) |
 | **The Legend of Zelda: Skyward Sword HD** | `01002DA013484000` | `v1.2` | `1.0.1` | 36 | 97.4 MiB | `f6337634c92b….nxt` | [Link](https://drive.google.com/file/d/1dcXeWj0TYDhQbJq0HaiT-puebs0WCPvU/view?usp=sharing) |
 
+### Tieru (6)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **1-2-Switch** | `01000320000CC000` | `v0.2` | `1.1.0` | 8 | 0.2 MiB | `b789e313b58b….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Everybody 1-2-Switch!** | `01006F900BF8E000` | `v0.1` | `1.0.1` | 1 | 1.9 MiB | `79cb85d1cc45….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Gang Beasts** | `0100D58012E12000` | `v0.2` | `1.28.1` | 2 | 0.0 MiB | `7dea2e0b7567….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Mario Kart 8 Deluxe** | `0100152000022000` | `v0.4` | `4.0.1` | 4 | 13.6 MiB | `04c4b5477793….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Nintendo Switch Sports** | `0100D2F00D5C0000` | `v0.1` | `1.5.0` | 2 | 0.5 MiB | `c99e77987429….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+| **Overcooked! Special Edition** | `01009B900401E000` | `v0.1` | `1.1.1` | 1 | 29.0 MiB | `8d7020292532….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
+
 ### SianokosyNadBugiem (5)
 
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
@@ -133,15 +145,6 @@ Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierd
 | **Pikmin 3 Deluxe** | `0100F4C009322000` | `ZIP 0dba23b0` | ⚠️ brak wersji | 4 | 8.0 MiB | `aeac5660ca51….nxt` | [Link](https://gamebanana.com/mods/756878) |
 | **Pikmin 4** | `0100B7C00933A000` | `ZIP 8d9a5cda` | ⚠️ brak wersji | 1 | 2.4 MiB | `b6357056d025….nxt` | [Link](https://gamebanana.com/mods/754597) |
 | **Princess Peach: Showtime!** | `01007A3009184000` | `ZIP fc8af74b` | ⚠️ brak wersji | 1 | 12.6 MiB | `7fe5cb1b8596….nxt` | [Link](https://gamebanana.com/mods/757620) |
-
-### Tieru (4)
-
-| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
-| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
-| **1-2-Switch** | `01000320000CC000` | `v0.2` | `1.1.0` | 8 | 0.2 MiB | `b789e313b58b….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
-| **Everybody 1-2-Switch!** | `01006F900BF8E000` | `v0.1` | `1.0.1` | 1 | 1.9 MiB | `79cb85d1cc45….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
-| **Mario Kart 8 Deluxe** | `0100152000022000` | `v0.2` | `1.0.0` | 4 | 13.5 MiB | `0abe7bb2675c….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
-| **Nintendo Switch Sports** | `0100D2F00D5C0000` | `v0.1` | `1.5.0` | 2 | 0.5 MiB | `c99e77987429….nxt` | [Link](https://github.com/TieruYT/NXTranslate) |
 
 ### DekodującySzyfr23, tomx86, Antrix, Voxar (3)
 
@@ -227,6 +230,12 @@ Opublikowano **103 spolszczenia** (łącznie **6.31 GiB**) — **89** z potwierd
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **The House in Fata Morgana: Dreams of the Revenants Edition** | `010016101100A000` | `v1 • teksty` | ⚠️ brak wersji | 3 | 37.8 MiB | `ca781bce7d0c….nxt` | [Link](https://www.mediafire.com/folder/30zrvo0pxv0pl/House+in+Fata+Morgana) |
+
+### Liv (Rogue Translators) • port Switch: Tieru (1)
+
+| Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Castlevania: Belmont's Curse** | `0100BA4026E94000` | `v1.01` | `1.1.4` • język w grze: Polski | 4 | 22.9 MiB | `df1de1e8aebb….nxt` | [Link](https://www.nexusmods.com/castlevaniabelmontscurse/mods/9) |
 
 ### Nosgothica • port Switch: Tieru (1)
 
