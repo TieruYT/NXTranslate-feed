@@ -304,6 +304,12 @@ Opublikowano **106 spolszczeń** (łącznie **6.36 GiB**) — **92** z potwierdz
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Trails in the Sky 1st Chapter** | `01002C9022770000` | `v3-Switch-test3` | ⚠️ brak wersji | 181 | 47.0 MiB | `544e9ed2b49d….nxt` | [Link](https://drive.google.com/drive/folders/1lBrou2BARUG1EyONFX9EeP4494Q10bPt?usp=sharing) |
 
+### PC PL: Microsoft / Lionhead • paczka: Kuziem • port Switch: Tieru (1)
+
+| Gra | Identyfikator | Wydanie | Platforma | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
+| :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
+| **Fable: The Lost Chapters** | `FABLE-NX` | `v1` | `Xbox / fable-nx` (Wi-Fi w NX Translate 0.20.15+) | 2 | 2.0 MiB | `fable-nx-pl-v1.nxt` | [Steam Guide](https://steamcommunity.com/sharedfiles/filedetails/?id=2069452491) |
+
 ---
 ### Jak zaktualizować pojedyncze spolszczenie (dla opiekuna katalogu)
 - Katalog `catalog-v5.nxt` ma podpis Ed25519. Każdy plik `.nxt` jest adresowany przez `SHA-256` swojego manifestu.
