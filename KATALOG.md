@@ -236,6 +236,7 @@ Opublikowano **106 spolszczeń** (łącznie **6.36 GiB**) — **92** z potwierdz
 | Gra | Title ID | Wydanie | Wersja gry | Plików | Rozmiar | Paczka (`.nxt`) | Źródło |
 | :--- | :--- | :--- | :--- | :---: | ---: | :--- | :--- |
 | **Castlevania: Belmont's Curse** | `0100BA4026E94000` | `v1.01` | `1.1.4` • język w grze: Polski | 4 | 22.9 MiB | `df1de1e8aebb….nxt` | [Link](https://www.nexusmods.com/castlevaniabelmontscurse/mods/9) |
+| **Castlevania: Belmont's Curse (1.1.5)** | `0100BA4026E94000` | `v1.02` | `1.1.5` • język w grze: Polski (paczka Wi-Fi w NX Translate 0.20.14+) | 4 | 22.9 MiB | `spec-0100BA4026E94000-576405a8bc4b.nxt` | [Link](https://www.nexusmods.com/castlevaniabelmontscurse/mods/9) |
 
 ### Nosgothica • port Switch: Tieru (1)
 
